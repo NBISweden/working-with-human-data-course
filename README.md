@@ -3,11 +3,13 @@
 > root of the main branch, then delete this note.
 
 <!-- generated:header -->
-# SciLifeLab Training Webpage Template
+# Working with Human data
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
-A Quarto-based template for creating, publishing and maintaining FAIR, reusable training websites with GitHub Pages. A landing page lists all instances of a training, and each training instance has its own website with an overview, schedule, content pages, syllabus and information pages, generated from structured data files.
+*(especially sensitive personal data)*
+
+Description of the content of the training. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer pharetra vehicula est non feugiat. Maecenas nec cursus eros, at consectetur enim. Ut tincidunt eros ipsum, ut tempor tortor eleifend eu. Aliquam hendrerit dui tristique felis faucibus semper. Integer placerat, mauris id tempus ultricies, felis magna ultricies risus, nec ullamcorper nisi justo ut mi. Duis scelerisque molestie sollicitudin.
 <!-- /generated:header -->
 
 <!-- Write this yourself -->
@@ -22,11 +24,18 @@ instances of the training. Each `release-YYMM` branch holds one instance
 ## Training information
 
 - **Website:** <https://nbisweden.github.io/working-with-human-data-course/>
+- **Target audience:** Describe the intended participant group
 - **Language:** English
-- **Version:** 1.0.0-alpha
 <!-- /generated:course-information -->
 
 <!-- generated:learning-outcomes -->
+## Learning outcomes
+
+After completing this training, participants will be able to:
+
+- Learning outcome 1
+- Learning outcome 2
+- Learning outcome 3
 <!-- /generated:learning-outcomes -->
 
 ## Training instances
@@ -45,9 +54,10 @@ of each instance are on its own `release-YYMM` branch.
 
 | Name | Role | Author | ORCID | Affiliation |
 |------|------|--------|-------|-------------|
-| Ineke Luijten | Founder | Yes | [0000-0001-5768-275X](https://orcid.org/0000-0001-5768-275X) | SciLifeLab Training Hub |
-| Nina Norgren | Founder | Yes | [0000-0002-3823-1555](https://orcid.org/0000-0002-3823-1555) | SciLifeLab Training Hub |
-| Dimitris Panouris | Founder | Yes | [0009-0005-2282-2982](https://orcid.org/0009-0005-2282-2982) | SciLifeLab Training Hub |
+| Firstname1 Lastname1 | Founder | Yes |  | Institution or organisation |
+| Firstname2 Lastname2 | Founder | Yes |  | Institution or organisation |
+| Firstname3 Lastname3 | Contributor | Yes |  | Institution or organisation |
+| Firstname4 Lastname4 | Contributor | Yes |  | Institution or organisation |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo.
 <!-- /generated:contributors -->
@@ -66,9 +76,9 @@ materials of a training instance.
 <!-- generated:citation -->
 ## Citation
 
-If you use this software, please cite it as:
+If you use these materials, please cite them as:
 
-> Luijten, I.; Norgren, N.; Panouris, D. SciLifeLab Training Webpage Template. Version 1.0.0-alpha. https://nbisweden.github.io/working-with-human-data-course/
+> Lastname1, F.; Lastname2, F.; Lastname3, F.; Lastname4, F. Working with Human data. https://nbisweden.github.io/working-with-human-data-course/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->
