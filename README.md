@@ -7,9 +7,9 @@
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
-*(especially sensitive personal data)*
+*especially sensitive personal data*
 
-Description of the content of the training. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer pharetra vehicula est non feugiat. Maecenas nec cursus eros, at consectetur enim. Ut tincidunt eros ipsum, ut tempor tortor eleifend eu. Aliquam hendrerit dui tristique felis faucibus semper. Integer placerat, mauris id tempus ultricies, felis magna ultricies risus, nec ullamcorper nisi justo ut mi. Duis scelerisque molestie sollicitudin.
+How do you handle human research data responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive data, and how to share data through specialised repositories with controlled access.
 <!-- /generated:header -->
 
 <!-- Write this yourself -->
@@ -33,9 +33,11 @@ instances of the training. Each `release-YYMM` branch holds one instance
 
 After completing this training, participants will be able to:
 
-- Learning outcome 1
-- Learning outcome 2
-- Learning outcome 3
+- Identify personal data and recognise when human research data require additional safeguards
+- Explain the legal and ethical requirements that apply when collecting, using, and sharing human research data
+- Distinguish the roles and responsibilities of researchers, data controllers, and data processors
+- Select appropriate measures for storing, transferring, and protecting sensitive research data
+- Identify when controlled access is needed and choose a suitable repository for sharing sensitive research data
 <!-- /generated:learning-outcomes -->
 
 ## Training instances

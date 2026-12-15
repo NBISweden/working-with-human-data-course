@@ -3,5 +3,5 @@ Working with Human data
 :::
 
 :::{.hero__subtitle}
-(especially sensitive personal data)
+especially sensitive personal data
 :::

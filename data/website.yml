@@ -59,9 +59,9 @@ website:
         height: 56
         primary: true
 
-      # - src: "img/logos/partner-logo.svg"
-      #   alt: "Partner organisation"
-      #   height: 40
+      - src: "img/logos/nbis-neg.png"
+        alt: "NBIS"
+        height: 50
 
   # ==================================================
   # Labels
@@ -71,13 +71,13 @@ website:
 
   labels:
     # Button that links to the current training instance.
-    hero_view_current_label: "Take me to the current instance"
+    hero_view_current_label: "Go to the latest version of the course"
     # Button that links to the registration of the current instance.
     # Only shown when the current instance has a registration_url in
     # data/instances.yml.
-    hero_registration_open_label: "Register now"
+    hero_registration_open_label: " Register now"
     # Heading of the banner that lists all training instances.
-    instances_band_title: "All training instances"
+    instances_band_title: "All previous courses"
 
   # ==================================================
   # "All training instances" banner
