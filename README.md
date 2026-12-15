@@ -3,13 +3,13 @@
 > root of the main branch, then delete this note.
 
 <!-- generated:header -->
-# Working with Human data
+# Working with human data
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
-*A practical guide to handling sensitive personal data in research*
+*A practical guide to handling sensitive personal data*
 
-How do you handle human research data responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive data, and how to share data through specialised repositories with controlled access.
+How do you handle human research data (personal data and sensitive personal data) responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal and sensitive personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive personal data, and how to share data through specialised repositories with controlled access.
 <!-- /generated:header -->
 
 <!-- Write this yourself -->
@@ -24,8 +24,8 @@ instances of the training. Each `release-YYMM` branch holds one instance
 ## Training information
 
 - **Website:** <https://nbisweden.github.io/working-with-human-data-course/>
-- **Target audience:** This course is for researchers, PhD students, and research support staff who work with or plan to work with personal data in research. It is particularly relevant to those who collect, store, analyse, or share sensitive human research data.
-- **Expertise level:** Beginners
+- **Target audience:** This course is for researchers, PhD students, and research support staff who work with or plan to work with personal data in life-science research. It is particularly relevant to those who collect, store, analyse, or share sensitive personal data.
+- **Expertise level:** Beginner
 - **Language:** English
 <!-- /generated:course-information -->
 
@@ -34,11 +34,11 @@ instances of the training. Each `release-YYMM` branch holds one instance
 
 After completing this training, participants will be able to:
 
-- Identify personal data and recognise when human research data require additional safeguards
-- Explain the legal and ethical requirements that apply when collecting, using, and sharing human research data
+- Identify personal and sensitive personal data and recognise when it requires additional safeguards
+- Explain the legal and ethical requirements that apply when collecting, using, and sharing personal and sensitive personal data
 - Distinguish the roles and responsibilities of researchers, data controllers, and data processors
-- Select appropriate measures for storing, transferring, and protecting sensitive research data
-- Identify when controlled access is needed and choose a suitable repository for sharing sensitive research data
+- Select appropriate measures for storing, transferring, and protecting sensitive personal data
+- Identify when controlled access is needed and choose a suitable repository for sharing sensitive personal data
 <!-- /generated:learning-outcomes -->
 
 ## Training instances
@@ -81,7 +81,7 @@ materials of a training instance.
 
 If you use these materials, please cite them as:
 
-> Torstensson, E.; Strömberg, M.; Kronander, E.; Jareborg, N. Working with Human data. https://nbisweden.github.io/working-with-human-data-course/
+> Torstensson, E.; Strömberg, M.; Kronander, E.; Jareborg, N. Working with human data. https://nbisweden.github.io/working-with-human-data-course/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->

@@ -1,7 +1,7 @@
 :::{.hero__title}
-Working with Human data
+Working with human data
 :::
 
 :::{.hero__subtitle}
-A practical guide to handling sensitive personal data in research
+A practical guide to handling sensitive personal data
 :::
