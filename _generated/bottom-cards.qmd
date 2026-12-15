@@ -8,8 +8,8 @@
 </div>
 
 :::{.people-list}
-- Firstname1 Lastname1
-- Firstname2 Lastname2
+- Elisavet Torstensson
+- Mattias Strömberg
 :::
 :::
 
@@ -22,8 +22,8 @@
 </div>
 
 :::{.people-list}
-- Firstname3 Lastname3
-- Firstname4 Lastname4
+- Elin Kronander
+- Niclas Jareborg
 :::
 :::
 :::

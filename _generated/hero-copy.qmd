@@ -3,5 +3,5 @@ Working with Human data
 :::
 
 :::{.hero__subtitle}
-especially sensitive personal data
+A practical guide to handling sensitive personal data in research
 :::

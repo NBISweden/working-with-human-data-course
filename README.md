@@ -7,7 +7,7 @@
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
-*especially sensitive personal data*
+*A practical guide to handling sensitive personal data in research*
 
 How do you handle human research data responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive data, and how to share data through specialised repositories with controlled access.
 <!-- /generated:header -->
@@ -57,10 +57,10 @@ of each instance are on its own `release-YYMM` branch.
 
 | Name | Role | Author | ORCID | Affiliation |
 |------|------|--------|-------|-------------|
-| Firstname1 Lastname1 | Founder | Yes |  | Institution or organisation |
-| Firstname2 Lastname2 | Founder | Yes |  | Institution or organisation |
-| Firstname3 Lastname3 | Contributor | Yes |  | Institution or organisation |
-| Firstname4 Lastname4 | Contributor | Yes |  | Institution or organisation |
+| Elisavet Torstensson | Founder | Yes |  | NBIS Data Management Team |
+| Mattias Strömberg | Founder | Yes |  | NBIS Data Management Team |
+| Elin Kronander | Contributor | Yes |  | NBIS |
+| Niclas Jareborg | Contributor | Yes |  | NBIS |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo.
 <!-- /generated:contributors -->
@@ -81,7 +81,7 @@ materials of a training instance.
 
 If you use these materials, please cite them as:
 
-> Lastname1, F.; Lastname2, F.; Lastname3, F.; Lastname4, F. Working with Human data. https://nbisweden.github.io/working-with-human-data-course/
+> Torstensson, E.; Strömberg, M.; Kronander, E.; Jareborg, N. Working with Human data. https://nbisweden.github.io/working-with-human-data-course/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->
