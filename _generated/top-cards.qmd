@@ -38,10 +38,10 @@ How do you handle human research data responsibly from study planning to data sh
 </div>
 
 :::{.card-copy}
-- Keyword 1
-- Keyword 2
-- Keyword 3
-- Keyword 4
+- Personal data
+- Research ethics
+- Data security
+- Controlled-access data sharing
 :::
 :::
 
@@ -54,10 +54,11 @@ How do you handle human research data responsibly from study planning to data sh
 </div>
 
 :::{.card-copy}
-- Topic 1
-- Topic 2
-- Topic 3
-- Topic 4
+- Legal Frameworks for Human Data
+- Roles, Responsibilities, and Documentation When Working with Personal Data
+- Working Securely with Sensitive Human Data
+- Making correct Decisions when working with Sensitive personal Data
+- Depositing and Accessing Data in FEGA Sweden
 :::
 :::
 :::

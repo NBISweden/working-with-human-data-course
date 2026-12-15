@@ -24,7 +24,8 @@ instances of the training. Each `release-YYMM` branch holds one instance
 ## Training information
 
 - **Website:** <https://nbisweden.github.io/working-with-human-data-course/>
-- **Target audience:** Describe the intended participant group
+- **Target audience:** This course is for researchers, PhD students, and research support staff who work with or plan to work with personal data in research. It is particularly relevant to those who collect, store, analyse, or share sensitive human research data.
+- **Expertise level:** Beginners
 - **Language:** English
 <!-- /generated:course-information -->
 
