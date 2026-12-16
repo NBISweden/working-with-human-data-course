@@ -1,2 +1,1 @@
-- [Go to the latest version of the course](<./0000/>){.hero-cta .hero-cta--primary}
-- [ Register now](<https://example.org/registration>){.hero-cta .hero-cta--secondary}
+- [Go to the latest version of the course](<./2702/>){.hero-cta .hero-cta--primary}

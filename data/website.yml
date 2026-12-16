@@ -77,7 +77,7 @@ website:
     # data/instances.yml.
     hero_registration_open_label: " Register now"
     # Heading of the banner that lists all training instances.
-    instances_band_title: "All previous courses"
+    instances_band_title: "All training instances"
 
   # ==================================================
   # "All training instances" banner
