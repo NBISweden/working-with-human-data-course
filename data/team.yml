@@ -80,7 +80,7 @@ team:
       family_names: "Kronander"
       roles:
         - Contributor
-      affiliation: "NBIS"
+      affiliation: "NBIS Data Management Team"
       orcid: ""
       citation_author: true
 
@@ -88,6 +88,6 @@ team:
       family_names: "Jareborg"
       roles:
         - Contributor
-      affiliation: "NBIS"
+      affiliation: "NBIS Data Management Team"
       orcid: ""
       citation_author: true
