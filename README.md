@@ -9,8 +9,7 @@ How do you handle human research data (personal data and sensitive personal data
 <!-- /generated:header -->
 
 <!-- Write this yourself -->
-This repository contains the website and teaching materials for the training "Working with Human data". This repository contains the website and teaching materials for this
-training. The `main` branch holds the landing page, which lists all
+This repository contains the website and teaching materials for the training "Working with Human data". The `main` branch holds the landing page, which lists all
 instances of the training. Each `release-YYMM` branch holds one instance
 (one time the training is given) and is published as its own website.
 
@@ -55,8 +54,8 @@ of each instance are on its own `release-YYMM` branch.
 |------|------|--------|-------|-------------|
 | Elisavet Torstensson | Founder | Yes |  | NBIS Data Management Team |
 | Mattias Strömberg | Founder | Yes |  | NBIS Data Management Team |
-| Elin Kronander | Contributor | Yes |  | NBIS |
-| Niclas Jareborg | Contributor | Yes |  | NBIS |
+| Elin Kronander | Contributor | Yes |  | NBIS Data Management Team |
+| Niclas Jareborg | Contributor | Yes |  | NBIS Data Management Team |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo.
 <!-- /generated:contributors -->
