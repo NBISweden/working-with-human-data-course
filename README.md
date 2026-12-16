@@ -1,7 +1,3 @@
-
-> **Template:** copy this file over the [README.md](../README.md) in the
-> root of the main branch, then delete this note.
-
 <!-- generated:header -->
 # Working with human data
 
