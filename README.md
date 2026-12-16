@@ -22,7 +22,7 @@ website.
 <!-- generated:course-information -->
 ## Training information
 
-- **Website:** <https://your-organisation.github.io/your-repository/2505/>
+- **Website:** <https://nbisweden.github.io/working-with-human-data-course/2702/>
 - **Dates:** 2026-01-01 – 2026-01-02
 - **Duration:** Number of days
 - **Mode:** Online / In-person / Hybrid
@@ -30,7 +30,7 @@ website.
 - **Target audience:** Describe the intended participant group
 - **Expertise level:** Beginner / Intermediate / Advanced
 - **Language:** Language the training is provided in
-- **Version:** 2505
+- **Version:** 2702
 <!-- /generated:course-information -->
 
 <!-- generated:learning-outcomes -->
@@ -72,13 +72,15 @@ preparation and setup, with notes for each module.
 <!-- generated:contributors -->
 ## Contributors
 
-| Name | Role | ORCID | Affiliation |
-|------|------|-------|-------------|
-| Firstname1 Lastname1 | Training lead | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
-| Firstname2 Lastname2 | Training lead |  | Institution or organisation |
-| Firstname3 Lastname3 | Instructor |  | Institution or organisation |
-| Firstname4 Lastname4 | Contributor | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
-| Firstname5 Lastname5 | Contributor |  | Institution or organisation |
+| Name | Role | Author | ORCID | Affiliation |
+|------|------|--------|-------|-------------|
+| Firstname1 Lastname1 | Training lead | Yes | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
+| Firstname2 Lastname2 | Training lead | Yes |  | Institution or organisation |
+| Firstname3 Lastname3 | Instructor | Yes |  | Institution or organisation |
+| Firstname4 Lastname4 | Contributor | No | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
+| Firstname5 Lastname5 | Contributor | No |  | Institution or organisation |
+
+Only authors are credited in the [citation](#citation), and as creators on Zenodo. The others are listed on Zenodo as contributors.
 <!-- /generated:contributors -->
 
 
@@ -97,7 +99,7 @@ report a problem or suggest a change.
 
 If you use these materials, please cite them as:
 
-> Lastname1, F.; Lastname2, F.; Lastname3, F. Training title. Version 2505. https://your-organisation.github.io/your-repository/2505/
+> Lastname1, F.; Lastname2, F.; Lastname3, F. Training title. Version 2702. https://nbisweden.github.io/working-with-human-data-course/2702/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->
