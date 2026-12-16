@@ -54,8 +54,8 @@ of each instance are on its own `release-YYMM` branch.
 |------|------|--------|-------|-------------|
 | Elisavet Torstensson | Founder | Yes |  | NBIS Data Management Team |
 | Mattias Strömberg | Founder | Yes |  | NBIS Data Management Team |
-| Elin Kronander | Contributor | Yes |  | NBIS Data Management Team |
-| Niclas Jareborg | Contributor | Yes |  | NBIS Data Management Team |
+| Elin Kronander | Contributor | Yes |  | NBIS |
+| Niclas Jareborg | Contributor | Yes |  | NBIS |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo.
 <!-- /generated:contributors -->
