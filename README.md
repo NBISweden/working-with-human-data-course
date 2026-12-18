@@ -21,11 +21,21 @@ website.
 ## Training information
 
 - **Website:** <https://nbisweden.github.io/working-with-human-data-course/2702/>
+<<<<<<< HEAD
 - **Mode:** Online
 - **Location:** Online
 - **Target audience:** This course is for researchers, PhD students, and research support staff who work with or plan to work with personal data in life-science research. It is particularly relevant to those who collect, store, analyse, or share sensitive personal data.
 - **Expertise level:** Beginner
 - **Language:** English
+=======
+- **Dates:** 2026-01-01 – 2026-01-02
+- **Duration:** Number of days
+- **Mode:** Online / In-person / Hybrid
+- **Location:** Venue name or online
+- **Target audience:** Describe the intended participant group
+- **Expertise level:** Beginner / Intermediate / Advanced
+- **Language:** Language the training is provided in
+>>>>>>> 89e70e92f6d3154c627b6899abd1fd1f19437c5a
 - **Version:** 2702
 <!-- /generated:course-information -->
 
@@ -97,7 +107,11 @@ report a problem or suggest a change.
 
 If you use these materials, please cite them as:
 
+<<<<<<< HEAD
 > Lastname1, F.; Lastname2, F.; Lastname3, F. Working with Human data. Version 2702. https://nbisweden.github.io/working-with-human-data-course/2702/
+=======
+> Lastname1, F.; Lastname2, F.; Lastname3, F. Training title. Version 2702. https://nbisweden.github.io/working-with-human-data-course/2702/
+>>>>>>> 89e70e92f6d3154c627b6899abd1fd1f19437c5a
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->
