@@ -47,9 +47,7 @@ resources:
   # --------------------------------------------------
 
   intro: >
-    Use this page to provide resources participants can explore
-    after the training, including further reading, useful links,
-    documentation, tools, datasets, and related training.
+    In this page you can find references of the material used to create the different modules.
 
 
   # --------------------------------------------------
@@ -61,18 +59,14 @@ resources:
   
   further_reading:
 
-    - title: "Resource title"
+    - title: ""
       description: >
-        Briefly describe the resource, including what it covers
-        or what participants can find in it.
-      url: "https://example.org"
+      url: ""
 
   
-    - title: "Resource title"
+    - title: ""
       description: >
-        Briefly describe the resource, including what it covers
-        or what participants can find in it.
-      url: "https://example.org"
+      url: ""
 
 
   # --------------------------------------------------
@@ -85,22 +79,16 @@ resources:
 
   useful_links:
 
-    - title: "Resource title"
+    - title: "Reference 1"
       description: >
-        Briefly describe the website, organisation, service,
-        or other resource.
       url: "https://example.org"
 
-    - title: "Resource title"
+    - title: "Reference 2"
       description: >
-        Briefly describe the website, organisation, service,
-        or other resource.
       url: "https://example.org"
 
-    - title: "Resource title"
+    - title: "Reference 3"
       description: >
-        Briefly describe the website, organisation, service,
-        or other resource.
       url: "https://example.org"
 
 
@@ -113,11 +101,11 @@ resources:
 
   documentation_and_tutorials:
 
-    - title: "Resource title"
+    - title: ""
       description: >
         Briefly describe what the documentation or tutorial covers
         and what participants can find there.
-      url: "https://example.org"
+      url: ""
 
 
   # --------------------------------------------------
@@ -128,18 +116,7 @@ resources:
   # tools that participants may want to continue using
   # after the training.
 
-  tools_and_software:
-
-    - title: "Tool name"
-      description: >
-        Briefly describe the tool or software and what it is used for.
-      url: "https://example.org"
-
-    - title: "Tool name"
-      description: >
-        Briefly describe the tool or software and what it is used for.
-      url: "https://example.org"
-
+  
 
   # --------------------------------------------------
   # Datasets
@@ -149,15 +126,7 @@ resources:
   # or other data resources participants can use for
   # further exploration or practice.
 
-  datasets:
-
-    - title: "Dataset name"
-      description: >
-        Briefly describe the dataset, repository, or data resource
-        and what it contains.
-      url: "https://example.org"
-
-
+ 
   # --------------------------------------------------
   # Related training
   # --------------------------------------------------
@@ -167,12 +136,8 @@ resources:
 
   related_training:
 
-    - title: "Related training"
+    - title: ""
       description: >
         Briefly describe the training and the topics it covers.
-      url: "https://example.org"
+      url: ""
 
-    - title: "Related training"
-      description: >
-        Briefly describe the training and the topics it covers.
-      url: "https://example.org"
