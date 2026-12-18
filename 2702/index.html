@@ -57,6 +57,7 @@ ul.task-list li input[type="checkbox"] {
     "search-submit-button-title": "Submit"
   }
 }</script>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org/",
@@ -65,35 +66,30 @@ ul.task-list li input[type="checkbox"] {
   "http://purl.org/dc/terms/conformsTo": {
     "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE"
   },
-  "name": "Training title",
-  "description": "Provide a short description of the training, including its main topic, purpose, or focus.",
-  "keywords": "Keyword 1, Keyword 2, Keyword 3",
+  "name": "Working with Human data",
+  "description": "This is a five-module course on how to manage human research data responsibly, from planning a study to sharing its results. Through practical examples and a case study, you’ll learn to recognise when data need extra protection, understand your legal and ethical responsibilities, and make informed decisions about how to store, transfer, and share sensitive data securely.",
+  "keywords": "Personal data, “Sensitive personal data”, “GDPR”, “Decision making”, “Roles and responsibilities”, Research ethics, Data security, Controlled-access data sharing",
   "url": "https://nbisweden.github.io/working-with-human-data-course/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "educationalLevel": "Beginner / Intermediate / Advanced",
+  "educationalLevel": "Beginner",
   "teaches": [
-    "Add a learning outcome",
-    "Add another learning outcome",
-    "Add another learning outcome"
+    "Identify personal and sensitive personal data and recognise when it requires additional safeguards",
+    "Explain the legal and ethical requirements that apply when collecting, using, and sharing personal and sensitive personal data",
+    "Distinguish the roles and responsibilities of researchers, data controllers, and data processors",
+    "Select appropriate measures for storing, transferring, and protecting sensitive personal data",
+    "Identify when controlled access is needed and choose a suitable repository for sharing sensitive personal data"
   ],
   "coursePrerequisites": [
-    "Describe a required knowledge prerequisite",
-    "Add another knowledge prerequisite",
-    "Describe a required technical prerequisite",
-    "Add another technical prerequisite"
+    "No previous knowledge required"
   ],
   "audience": {
     "@type": "Audience",
-    "audienceType": "Describe the intended participant group"
+    "audienceType": "This course is for researchers, PhD students, and research support staff who work with or plan to work with personal data in life-science research. It is particularly relevant to those who collect, store, analyse, or share sensitive personal data."
   },
   "provider": [
     {
       "@type": "Organization",
-      "name": "Name of organizing institution"
-    },
-    {
-      "@type": "Organization",
-      "name": "Add another organizing institution"
+      "name": "National Bioinformatics Infrastructure Sweden"
     }
   ],
   "creator": [
@@ -131,11 +127,9 @@ ul.task-list li input[type="checkbox"] {
       "http://purl.org/dc/terms/conformsTo": {
         "@id": "https://bioschemas.org/profiles/CourseInstance/1.0-RELEASE"
       },
-      "courseMode": "Online / In-person / Hybrid",
-      "location": "Venue name or online",
-      "startDate": "2026-01-01",
-      "endDate": "2026-01-02",
-      "inLanguage": "Language the training is provided in",
+      "courseMode": "Online",
+      "location": "Online",
+      "inLanguage": "en",
       "instructor": [
         {
           "@type": "Person",
@@ -167,17 +161,7 @@ ul.task-list li input[type="checkbox"] {
       "organizer": [
         {
           "@type": "Organization",
-          "name": "Name of organizing institution"
-        },
-        {
-          "@type": "Organization",
-          "name": "Add another organizing institution"
-        }
-      ],
-      "funder": [
-        {
-          "@type": "Organization",
-          "name": "Name of funding organisation"
+          "name": "National Bioinformatics Infrastructure Sweden"
         }
       ],
       "url": "https://nbisweden.github.io/working-with-human-data-course/2702/"
@@ -269,7 +253,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="course-navbar-content">
 <div class="course-navbar-title">
 <h1>
-Training title
+Working with Human data
 </h1>
 </div>
 <div class="course-navbar-menu">
@@ -287,7 +271,7 @@ Information<i class="bi bi-chevron-down course-navbar-dropdown-icon"></i>
 </div>
 </div>
 <div class="course-navbar-brand">
-<p><img src="img/scilifelab-logo-full-neg.png" alt="SciLifeLab" class="course-navbar-logo course-navbar-logo-full" style="height: 46px; width: auto;"> <img src="img/scilifelab-logo-neg.png" alt="" class="course-navbar-logo course-navbar-logo-symbol" style="height: 46px; width: auto;"></p>
+<p><img src="img/nbis-neg.png" alt="NBIS" class="course-navbar-logo" style="height: 40px; width: auto;"> <img src="img/scilifelab-logo-full-neg.png" alt="SciLifeLab" class="course-navbar-logo course-navbar-logo-full" style="height: 46px; width: auto;"> <img src="img/scilifelab-logo-neg.png" alt="" class="course-navbar-logo course-navbar-logo-symbol" style="height: 46px; width: auto;"></p>
 </div>
 </div>
 </div>
@@ -319,7 +303,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 <script>
 (function () {
-  var training = "Training title";
+  var training = "Working with Human data";
 
   function apply() {
     var path = window.location.pathname;
@@ -361,15 +345,14 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 <div class="course-welcome">
 <div class="course-welcome-layout">
-<section id="training-title" class="level1 course-welcome-text">
-<h1>Training title</h1>
+<section id="working-with-human-data" class="level1 course-welcome-text">
+<h1>Working with Human data</h1>
 <div class="course-welcome-meta">
-<p><span class="course-welcome-item"> <i class="bi bi-calendar2-event"></i> 01 Jan 2026 – 02 Jan 2026 </span></p>
-<p><span class="course-welcome-item"> <i class="bi bi-geo-alt"></i> Venue name or online </span></p>
+<p><span class="course-welcome-item"> <i class="bi bi-geo-alt"></i> Online </span></p>
 </div>
-<section id="welcome-to-the-training" class="level2">
-<h2 data-anchor-id="welcome-to-the-training">Welcome to the training</h2>
-<p>Use this section to introduce the training. Briefly describe what participants will learn, what they can expect, and what they will find on this website.</p>
+<section id="working-with-human-data-1" class="level2">
+<h2 data-anchor-id="working-with-human-data-1">Working with human data</h2>
+<p>This is a five-module course on how to manage human research data responsibly, from planning a study to sharing its results. Through practical examples and a case study, you’ll learn to recognise when data need extra protection, understand your legal and ethical responsibilities, and make informed decisions about how to store, transfer, and share sensitive data securely.</p>
 </section>
 </section>
 <div class="course-welcome-image">
@@ -377,80 +360,6 @@ document.addEventListener("DOMContentLoaded", function () {
 </div>
 </div>
 </div>
-<div class="course-registration-switch" data-opening="2026-01-01" data-closing="2026-12-31">
-<div data-registration-state="before" hidden="">
-<div class="course-registration">
-<div class="course-registration-content">
-<div class="course-registration-title">
-<p>Registration opens soon</p>
-</div>
-<div class="course-registration-message">
-<p>Registration for this training opens on 1 January 2026.</p>
-</div>
-</div>
-</div>
-</div>
-<div data-registration-state="open">
-<div class="course-registration">
-<div class="course-registration-content">
-<div class="course-registration-title">
-<p>Registration is open</p>
-</div>
-<div class="course-registration-deadline">
-Register by 31 December 2026.
-</div>
-<div class="course-registration-fee">
-Cost: amount SEK
-</div>
-<div class="course-registration-note">
-<p>Provide information on whether the training cost differs depending on the participant’s institution.</p>
-</div>
-</div>
-<p><a class="course-registration-button" href="https://registration.example.com"> Register for this training → </a></p>
-</div>
-</div>
-<div data-registration-state="closed" hidden="">
-<div class="course-registration">
-<div class="course-registration-content">
-<div class="course-registration-title">
-<p>Registration is closed</p>
-</div>
-<div class="course-registration-message">
-<p>Registration for this training is now closed.</p>
-</div>
-<div class="course-registration-note">
-<p>For questions or more information, please contact the training team.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-<script>
-(function () {
-  var banner = document.currentScript.previousElementSibling;
-  if (!banner || !banner.dataset.opening) {
-    return;
-  }
-
-  var now = new Date();
-  var today = [
-    now.getFullYear(),
-    String(now.getMonth() + 1).padStart(2, "0"),
-    String(now.getDate()).padStart(2, "0")
-  ].join("-");
-
-  var opening = banner.dataset.opening;
-  var closing = banner.dataset.closing;
-  var state =
-    today < opening ? "before" :
-    (!closing || today <= closing) ? "open" :
-    "closed";
-
-  banner.querySelectorAll("[data-registration-state]").forEach(function (part) {
-    part.hidden = part.dataset.registrationState !== state;
-  });
-})();
-</script>
 <div class="course-upcoming-section">
 <div class="course-section-label">
 <p>NEXT UP</p>
@@ -618,7 +527,7 @@ Provide a short update or important information for participants.
 <div class="landing-footer">
 <div class="landing-footer__meta">
 <p>
-By Name of organizing institution and Add another organizing institution. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+By National Bioinformatics Infrastructure Sweden. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
 </p>
 <p>
 This website was built using the <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template">SciLifeLab Training Webpage Template</a> and is hosted on GitHub Pages.
