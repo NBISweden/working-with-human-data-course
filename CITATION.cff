@@ -5,22 +5,25 @@ message: If you use or reuse these training materials, please cite them as below
 title: Working with Human data
 abstract: This is a five-module course on how to manage human research data responsibly, from planning a study to sharing its results. Through practical examples and a case study, you’ll learn to recognise when data need extra protection, understand your legal and ethical responsibilities, and make informed decisions about how to store, transfer, and share sensitive data securely.
 authors:
-- family-names: Lastname1
-  given-names: Firstname1
-  affiliation: Institution or organisation
-  orcid: https://orcid.org/0000-0000-0000-0000
-- family-names: Lastname2
-  given-names: Firstname2
-  affiliation: Institution or organisation
-- family-names: Lastname3
-  given-names: Firstname3
-  affiliation: Institution or organisation
+- family-names: Torstensson
+  given-names: Elisavet
+  affiliation: NBIS
+  orcid: https://orcid.org/0009-0005-1384-6608
+- family-names: Strömberg
+  given-names: Mattias
+  affiliation: NBIS
+  orcid: https://orcid.org/0000-0003-0648-3130
 contact:
-- family-names: Lastname1
-  given-names: Firstname1
-  affiliation: Institution or organisation
-  orcid: https://orcid.org/0000-0000-0000-0000
-  email: training.lead@example.org
+- family-names: Torstensson
+  given-names: Elisavet
+  affiliation: NBIS
+  orcid: https://orcid.org/0009-0005-1384-6608
+  email: elisavet.torstensson@nblis.se
+- family-names: Strömberg
+  given-names: Mattias
+  affiliation: NBIS
+  orcid: https://orcid.org/0000-0003-0648-3130
+  email: mattias.stromberg@nbis.se
 keywords:
 - Personal data
 - “Sensitive personal data”

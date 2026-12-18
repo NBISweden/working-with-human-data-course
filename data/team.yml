@@ -93,44 +93,42 @@ team:
     # preview, followed by instructors if fewer than two
     # training leads are available.
 
-    - given_names: "Firstname1"
-      family_names: "Lastname1"
-      roles:
+     - given_names: "Elisavet"
+       family_names: "Torstensson"
+       roles:
         - Training lead
-      job_title: "Job Title"
-      affiliation: "Institution or organisation"
-      email: "training.lead@example.org"
+       job_title: "Data Steward"
+       affiliation: "NBIS"
+       email: "elisavet.torstensson@nblis.se"
       # Set course_contact to true if participants should be able to identify this person as a course contact.
-      course_contact: true
-      bio: >
-        Provide a 1-to-2-sentence biography describing this person's
-        expertise, role in the training, and relevant experience.
-      # Optional profile links. Leave empty if not applicable.
-      orcid: "https://orcid.org/0000-0000-0000-0000"
-      linkedin: "https://www.linkedin.com/in/example"
-      github: ""
-      website: ""
-      image: "img/photos/team-photo.jpeg"
-      citation_author: true
+       course_contact: true
+       bio: >
+        
+       # Optional profile links. Leave empty if not applicable.
+       orcid: "https://orcid.org/0009-0005-1384-6608"
+       linkedin: ""
+       github: ""
+       website: ""
+       image: ""
+       citation_author: true
 
     # Add another training lead if applicable.
-    - given_names: "Firstname2"
-      family_names: "Lastname2"
-      roles:
+     - given_names: "Mattias"
+       family_names: "Strömberg"
+       roles:
         - Training lead
-      job_title: "Job Title"
-      affiliation: "Institution or organisation"
-      email: ""
-      course_contact: false
-      bio: >
-        Provide a 1-to-2-sentence biography describing this person's
-        expertise, role in the training, and relevant experience.
-      orcid: ""
-      linkedin: ""
-      github: "https://github.com/example"
-      website: "https://example.org"
-      image: "img/photos/team-photo.jpeg"
-      citation_author: true
+       job_title: "Data Steward"
+       affiliation: "NBIS"
+       email: "mattias.stromberg@nbis.se"
+       course_contact: true
+       bio: >
+        
+       orcid: "https://orcid.org/0000-0003-0648-3130"
+       linkedin: ""
+       github: ""
+       website: ""
+       image: ""
+       citation_author: true
 
     # --------------------------------------------------
     # Instructors
@@ -142,23 +140,39 @@ team:
     # Use the role "Instructor" to place a person in the
     # instructor section of the full Team page.
 
-    - given_names: "Firstname3"
-      family_names: "Lastname3"
-      roles:
+     - given_names: "Elisavet"
+       family_names: "Torstensson"
+       roles:
         - Instructor
-      job_title: "Job Title"
-      affiliation: "Institution or organisation"
-      email: "instructor@example.org"
-      course_contact: false
-      bio: >
-        Provide a 1-to-2-sentence biography describing this person's
-        expertise, role in the training, and relevant experience.
-      orcid: ""
-      linkedin: "https://www.linkedin.com/in/example"
-      github: ""
-      website: ""
-      image: "img/photos/team-photo.jpeg"
-      citation_author: true
+       job_title: ""
+       affiliation: "NBIS"
+       email: ""
+       course_contact: false
+       bio: >
+      
+       orcid: ""
+       linkedin: ""
+       github: ""
+       website: ""
+       image: ""
+       citation_author: false
+
+     - given_names: "Mattias"
+       family_names: "Strömberg"
+       roles:
+        - Instructor
+       job_title: ""
+       affiliation: "NBIS"
+       email: ""
+       course_contact: false
+       bio: >
+      
+       orcid: ""
+       linkedin: ""
+       github: ""
+       website: ""
+       image: ""
+       citation_author: false
 
     # Add another instructor if applicable.
 
@@ -173,38 +187,37 @@ team:
     # Use the role "Contributor" to place a person in the
     # contributor section of the full Team page.
 
-    - given_names: "Firstname4"
-      family_names: "Lastname4"
-      roles:
+     - given_names: "Elin"
+       family_names: "Kronander"
+       roles:
         - Contributor
-      job_title: "Job Title"
-      affiliation: "Institution or organisation"
-      email: ""
-      course_contact: false
-      bio: >
-        Provide a 1-to-2-sentence biography describing this person's
-        expertise, role in the training, and relevant experience.
-      orcid: "https://orcid.org/0000-0000-0000-0000"
-      linkedin: ""
-      github: "https://github.com/example"
-      website: ""
-      image: "img/photos/team-photo.jpeg"
-      citation_author: false
+       job_title: "Data Manager"
+       affiliation: "NBIS"
+       email: ""
+       course_contact: false
+       bio: >
+        
+       orcid: ""
+       linkedin: ""
+       github: ""
+       website: ""
+       image: ""
+       citation_author: false
 
     # Add another contributor if applicable.
     
-    - given_names: "Firstname5"
-      family_names: "Lastname5"
-      roles:
+     - given_names: "Niclas"
+       family_names: "Jareborg"
+       roles:
         - Contributor
-      job_title: ""
-      affiliation: "Institution or organisation"
-      email: "contributor@example.org"
-      course_contact: false
-      bio: ""
-      orcid: ""
-      linkedin: ""
-      github: ""
-      website: "https://example.org"
-      image: ""
-      citation_author: false
+       job_title: "Data Manager"
+       affiliation: "NBIS"
+       email: ""
+       course_contact: false
+       bio: ""
+       orcid: ""
+       linkedin: ""
+       github: ""
+       website: ""
+       image: ""
+       citation_author: false

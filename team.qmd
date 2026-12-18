@@ -12,3 +12,4 @@ title-block: false
 {{< include _sections/footer.qmd >}}
 
 :::
+<!-- preview refresh -->
