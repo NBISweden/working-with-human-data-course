@@ -80,10 +80,6 @@ course:
   description: >
     This is a five-module course on how to manage human research data responsibly, from planning a study to sharing its results. Through practical examples and a case study, you’ll learn to recognise when data need extra protection, understand your legal and ethical responsibilities, and make informed decisions about how to store, transfer, and share sensitive data securely.
 
-  credits:
-    value: numerical value
-    unit: ""
-    note: ""
 
   # --------------------------------------------------
   # Delivery
