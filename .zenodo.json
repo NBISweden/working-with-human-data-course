@@ -1,7 +1,7 @@
 {
-  "title": "Training title",
+  "title": "Working with Human data",
   "upload_type": "lesson",
-  "description": "<p>Provide a short description of the training, including its main topic, purpose, or focus.</p>\n<p>Training dates: 2026-01-01 – 2026-01-02.</p>\n<p>Training website: <a href=\"https://nbisweden.github.io/working-with-human-data-course/2702/\">https://nbisweden.github.io/working-with-human-data-course/2702/</a></p>\n<p>Funded by: Name of funding organisation.</p>",
+  "description": "<p>This is a five-module course on how to manage human research data responsibly, from planning a study to sharing its results. Through practical examples and a case study, you’ll learn to recognise when data need extra protection, understand your legal and ethical responsibilities, and make informed decisions about how to store, transfer, and share sensitive data securely.</p>\n<p>Training website: <a href=\"https://nbisweden.github.io/working-with-human-data-course/2702/\">https://nbisweden.github.io/working-with-human-data-course/2702/</a></p>",
   "creators": [
     {
       "name": "Lastname1, Firstname1",
@@ -31,13 +31,19 @@
     }
   ],
   "keywords": [
-    "Keyword 1",
-    "Keyword 2",
-    "Keyword 3"
+    "Personal data",
+    "“Sensitive personal data”",
+    "“GDPR”",
+    "“Decision making”",
+    "“Roles and responsibilities”",
+    "Research ethics",
+    "Data security",
+    "Controlled-access data sharing"
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
   "version": "2702",
+  "language": "eng",
   "related_identifiers": [
     {
       "identifier": "https://nbisweden.github.io/working-with-human-data-course/2702/",

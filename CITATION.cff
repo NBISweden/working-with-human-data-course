@@ -2,8 +2,8 @@
 # Validate with: cffconvert --validate
 cff-version: 1.2.0
 message: If you use or reuse these training materials, please cite them as below.
-title: Training title
-abstract: Provide a short description of the training, including its main topic, purpose, or focus.
+title: Working with Human data
+abstract: This is a five-module course on how to manage human research data responsibly, from planning a study to sharing its results. Through practical examples and a case study, you’ll learn to recognise when data need extra protection, understand your legal and ethical responsibilities, and make informed decisions about how to store, transfer, and share sensitive data securely.
 authors:
 - family-names: Lastname1
   given-names: Firstname1
@@ -22,9 +22,14 @@ contact:
   orcid: https://orcid.org/0000-0000-0000-0000
   email: training.lead@example.org
 keywords:
-- Keyword 1
-- Keyword 2
-- Keyword 3
+- Personal data
+- “Sensitive personal data”
+- “GDPR”
+- “Decision making”
+- “Roles and responsibilities”
+- Research ethics
+- Data security
+- Controlled-access data sharing
 license: CC-BY-4.0
 url: https://nbisweden.github.io/working-with-human-data-course/2702/
 repository-code: https://github.com/NBISweden/working-with-human-data-course
