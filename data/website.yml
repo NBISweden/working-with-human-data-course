@@ -331,8 +331,20 @@ content:
 
       - id: module-1
         label: "Module 1"
-        title: "How to structure a page"
+        title: "Legal Frameworks for Personal Data"
 
       - id: module-2
         label: "Module 2"
-        title: "How to highlight information" 
+        title: "Roles, Responsibilities, and Documentation When Working with Personal Data" 
+
+      - id: module-3
+        label: "Module 3"
+        title: "Working Securely with Sensitive Human Data" 
+
+      - id: module-4
+        label: "Module 4"
+        title: "Making Correct Decisions when Working with Human Data (especially personal data)"
+
+      - id: module-5
+        label: "Module 5"
+        title: "Depositing and Accessing Data in FEGA Sweden" 
