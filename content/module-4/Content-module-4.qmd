@@ -125,7 +125,7 @@ If the answer is yes, the data are **pseudonymised** — not anonymised. Note th
 
 #### An early classification pathway is the following :
 
-
+![Classification pathway ](../../docs/human-data-decision-guide-module4.png)
 
 ### Stage 3: Identify organisations and roles
 
