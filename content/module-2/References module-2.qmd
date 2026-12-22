@@ -1,0 +1,47 @@
+---
+title: "References"
+order: 2
+---
+
+## References
+
+### European Union
+
+- [General Data Protection Regulation (GDPR), Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=en)
+
+### European Data Protection Board (EDPB)
+
+- [Guidelines 07/2020 on the concepts of controller and processor in the GDPR](https://www.edpb.europa.eu/documents/guideline/guidelines-072020-concepts-controller-and-processor-gdpr_en)
+
+### Swedish Authority for Privacy Protection (IMY)
+
+- [Personal data controllers and processors](https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsansvariga-och-personuppgiftsbitraden/)
+- [Data processing agreements](https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/personuppgiftsansvariga-och-personuppgiftsbitraden/personuppgiftsbitradesavtal/)
+- [Data protection in research](https://www.imy.se/forskning)
+- [Sensitive personal data](https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/introduktion-till-gdpr/personuppgifter/kansliga-personuppgifter/)
+- [Data Protection Impact Assessments](https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/konsekvensbedomning/)
+- [Records of processing activities](https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/fora-register-over-behandling/)
+- [Data Protection Officers](https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/dataskyddsombud/om-dataskyddsombud-i-dataskyddsforordningen/)
+- [Transfers of personal data to third countries](https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/overforing-till-tredje-land/)
+
+### Swedish Ethical Review Authority (Etikprövningsmyndigheten)
+
+- [Responsibility for research](https://etikprovningsmyndigheten.se/for-forskare/ansvar/)
+- [Who is the research principal in a project?](https://etikprovningsmyndigheten.se/faq/vem-eller-vilka-ar-forskningshuvudman-man-for-ett-projekt/)
+- [What is an authorised representative of the research principal?](https://etikprovningsmyndigheten.se/faq/vad-ar-en-behorig-foretradare-for-forskningshuvudman/)
+- [Guidance on ethical review of research involving humans](https://etikprovningsmyndigheten.se/wp-content/uploads/2023/12/Vagledning-om-etikprovning-EPM.pdf)
+- [Information for research participants](https://etikprovningsmyndigheten.se/for-forskningsperson/)
+- [What information should be provided to research participants?](https://etikprovningsmyndigheten.se/faq/vad-ska-informationen-till-forskningspersonerna-innehalla/)
+
+### Swedish Research Council (Vetenskapsrådet)
+
+- [Planning, managing and making research data available](https://www.vr.se/soka-finansiering/krav-och-villkor/planera-hantera-och-tillgangliggora-forskningsdata.html)
+- [Template for Data Management Plans](https://www.vr.se/soka-finansiering/krav-och-villkor/mall-for-datahanteringsplaner.html)
+
+### ELIXIR Europe – RDMkit
+
+- [GDPR compliance: How do you protect research data under GDPR?](https://rdmkit.elixir-europe.org/gdpr_compliance#how-do-you-protect-research-data-under-gdpr)
+
+### SciLifeLab Research Data Management Guidelines
+
+- [GDPR and ethical review glossary](https://data-guidelines.scilifelab.se/topics/gdpr-ethical-review-glossary/)

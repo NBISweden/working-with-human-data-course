@@ -1,0 +1,590 @@
+---
+title: "Module 2"
+order: 1
+---
+
+# Roles, Responsibilities, and Documentation When Working with Personal Data
+
+## Introduction
+
+Working with personal data requires careful planning before data are collected, analysed, stored, or shared. This is especially important when the project involves special categories of personal data, often called **sensitive personal data**, such as genetic data or health information in clinical records.
+
+Good research data management includes organising files, choosing secure storage, and clarifying who is responsible for the data. Researchers also need to protect participants, comply with the General Data Protection Regulation (GDPR) and applicable ethical review requirements, and follow good research practice in their field.
+
+This module introduces the key roles, responsibilities, and documentation needed when working with personal data in a research project. The focus is on what should be considered before the project starts.
+
+## Core question
+
+By the end of this module, you should be able to answer this question.
+
+**What roles, responsibilities, documentation, and safeguards must be in place before I can responsibly work with personal data?**
+
+## Learning objectives
+
+After completing this module, you should be able to:
+
+1. **Explain** why identifying roles, responsibilities, documentation, and safeguards is essential when working with personal data.
+2. **Identify and explain** common roles in a research project, such as data controller, data processor, joint data controller, and Data Protection Officer.
+3. **Identify** which key documents are required before processing personal data.
+4. **Apply** a basic checklist to a research scenario involving sensitive personal data.
+5. **Discuss** possible risks, such as re-identification, data breaches, and unclear responsibilities.
+
+## Why personal data need special care
+
+Research involving personal data requires additional consideration because the data relate to real people and may affect their privacy, rights, and well-being. This includes the right to respect for private life, protected by Article 8 of the European Convention on Human Rights.
+
+As described in Module 1, human data may include personal data, including sensitive personal data such as health or genetic data. Module 1 also introduced key concepts such as personal data, data processing, pseudonymisation, GDPR, and ethical review requirements. For a more detailed explanation of these concepts and their application when working with personal data, please refer to Module 1.
+
+When working with personal data, responsibilities extend beyond data analysis. Data must be managed appropriately throughout the entire data lifecycle, from collection and storage to sharing, archiving, or deletion.
+
+Because personal data may be linked to individuals, improper handling can pose privacy risks, lead to legal noncompliance, and erode trust in research.
+
+::: {.callout-important}
+
+Before a project begins, clarify who is responsible for the personal data and identify the documentation, agreements, and safeguards the project needs.
+:::
+
+## Roles and responsibilities
+
+Before working with personal data, identify who is responsible for the research and who is responsible for the processing of personal data. Clear roles and responsibilities help ensure legal compliance, protect research participants, and support good research data management practices.
+
+### Data subject
+
+A **data subject** is an individual whose personal data are processed, for example when the research team collects, uses, or analyses their data. Depending on the study, this may include patients, research participants, volunteers, or individuals whose information appears in existing datasets.
+
+Under the GDPR, data subjects have rights relating to the processing of their personal data. These include the right to receive information about the processing, access their data, and request erasure in certain circumstances.
+
+### Data protection roles under the GDPR
+
+#### Data controller
+
+The data controller decides why and how personal data is processed. In academia, the university or research institution often acts as the data controller. The Controller is responsible for ensuring that the processing complies with applicable regulations, including the GDPR.
+
+#### Data processor
+
+A data processor is an organisation that processes personal data on behalf of and in accordance with documented instructions from the data controller. Examples may include external analysis platforms, IT service providers, or storage services. If a data controller uses a data processor, a Data Processing Agreement (DPA) must be established between them (see [Agreements between organisations](#agreements-between-organisations)).
+
+#### Sub-processor
+
+A sub-processor carries out specific processing activities on behalf of a processor. The processor needs prior specific or general written authorisation from the controller and must impose the applicable data protection obligations on the sub-processor by contract.
+
+#### Joint controllers
+
+Sometimes two or more organisations jointly decide why and how personal data is processed. They act as joint controllers for the processing they jointly determine. joint controllers must, in a transparent manner, clearly define and document their respective responsibilities in an arrangement, often set out in a Joint Controllership Agreement (JCA).
+
+#### Data Protection Officer
+
+The Data Protection Officer (DPO) independently monitors the organisation’s compliance with data protection legislation and provides advice on its data protection obligations. The organisation remains responsible for compliance.
+
+### Ethical review roles under the Swedish Ethical Review Act
+
+#### Research principal (Forskningshuvudman)
+
+The research principal (forskningshuvudman) is the organisation within whose activities the research is conducted, such as a University, region, authority, or company. The research principal is responsible for ensuring that the research is conducted in accordance with the ethical approval and applicable requirements.
+
+#### Authorised representative (Behörig företrädare)
+
+The authorised representative is a person authorised to represent the research principal, such as a head of department or unit manager. The ethical review application must be signed by both the authorised representative and the responsible researcher.
+
+#### Responsible researcher (Ansvarig forskare)
+
+One responsible researcher oversees the research for the whole project and acts as the point of contact for the Swedish Ethical Review Authority and research participants. The person must have sufficient scientific competence and ensure that others involved in the project are appropriately qualified.
+
+::: {.callout-note}
+Identify the ethical review roles and GDPR roles for each project. An organisation may be both the research principal and the data controller. The data controller must meet GDPR requirements whenever the regulation applies, including for projects that require ethical approval.
+:::
+
+### Research Data Office
+
+Many universities and research organisations have a **Research Data Office (RDO)** or a similar support function. Contact your local team early for help with data management planning, approved storage, data sharing, and institutional procedures.
+
+<!-- Insert Figure 1 here. Caption: Roles and responsibilities in a research project. -->
+
+### In practice
+
+Before starting a research project involving personal data, you should be clear about your own role and your organisation’s responsibilities.
+
+Ask yourself:
+
+- Does my project involve personal data? Is the personal data categorised as sensitive (e.g. health or genetic data)?
+- Who are the data subjects?
+- Who is the research principal?
+- Who is authorised to represent the research principal?
+- Who is the responsible researcher and main contact for the project?
+- Who is the data controller for the processing in this project?
+- Are joint data controllers involved?
+- Are data processors, sub-processors (e.g. external services) involved?
+- Have I contacted the appropriate support functions in my organisation?
+- What ethical review, data-protection, and institutional documentation are required before the project begins? Clarifying these roles early helps prevent misunderstandings, ensures legal compliance, and supports responsible data handling throughout the project.
+
+::: {.callout-note}
+The principal investigator (PI) conducts research within the framework set by the institution. Institutional policies, legal requirements, and applicable agreements govern who can control and use the research data. The institution generally acts as the data controller. It remains accountable for the processing when it engages a processor or authorises a sub-processor.
+:::
+
+## Where can you get help?
+
+When planning a research project involving personal data, you do not need to solve every question on your own. Most institutions provide specialised support functions that can help with legal, ethical, technical, and data management issues.
+
+| If you have questions about… | Who can help? |
+| --- | --- |
+| Data management planning, storage, sharing, archiving, or FAIR data practices | Research Data Office (RDO) or Data Steward |
+| GDPR, personal data processing, or data protection requirements | Legal Affairs Division |
+| Ethical review applications and research ethics requirements | Institutional research ethics support or the Swedish Ethical Review Authority |
+| Information classification, secure storage, and information security | Information Security Officer or IT Security Team |
+| Data processing agreements, collaboration agreements, or data sharing agreements | Legal Affairs Division |
+| Institutional procedures and local policies | Research Data Office (RDO) |
+| Technical solutions for storing or analysing sensitive data | IT Services or Secure Computing Support Team |
+
+::: {.callout-tip}
+## Contact support early
+
+Contact the relevant support functions early in the planning phase. Many legal, ethical, and technical requirements must be addressed before data collection begins.
+:::
+
+## Required documentation, assessments, and agreements
+
+The documentation and agreements needed depend on the research activities, the data involved, and the roles of participating organisations. The following overview explains the main documents and when they apply. Some requirements may be addressed within a broader document or agreement rather than through separate documents.
+
+Consult your institution’s support functions early to identify what your project needs. These activities often take place alongside one another during project planning.
+
+### Planning and documenting the research
+
+#### Data Management Plan
+
+A Data Management Plan (DMP) describes how research data will be collected, organised, stored, protected, shared, and preserved throughout the project. Creating a DMP early can help identify responsibilities, documentation requirements, security needs, and potential risks before data collection begins. The DMP should be reviewed and updated as the project develops.
+
+#### Ethical approval
+
+Ethical approval is a formal decision from an ethical review authority confirming that a research project may be conducted as described in the approved application. In Sweden, research covered by the Ethical Review Act must receive approval from the Swedish Ethical Review Authority (Etikprövningsmyndigheten) before the research begins.
+
+If ethical approval is required, this must be obtained before the project starts. See Module 1 for when ethical review and approval are required.
+
+#### Participant information and consent
+
+Participant information explains the research purpose, what participation involves, how personal data will be used and protected, and whom participants can contact with questions. Participants must also receive applicable information about the processing of their personal data and their data protection rights.
+
+Where informed consent to participate is required, it must be obtained and documented appropriately. Consent to participate in research should be distinguished from consent as a legal basis for processing personal data under GDPR. The applicable GDPR legal basis must be identified separately.
+
+#### Record of Processing Activities (ROPA)
+
+A Record of Processing Activities, often called ROPA, documents how personal data is processed. It includes information on the purpose, data categories, recipients, retention period, and security measures.
+
+Ensure that the project’s processing activities are recorded in the organisation’s register in accordance with its internal procedures. This may involve creating a new entry or updating an existing one. Contact your institution’s data protection support function for guidance.
+
+### Assessing risks and selecting safeguards
+
+#### Information classification
+
+Information classification helps you determine how sensitive the data are, what level of protection they require, and which systems are suitable. Higher-risk data usually require stronger security measures, such as access control, encryption, secure storage, and clear procedures.
+
+#### Risk assessment
+
+A risk assessment identifies what could go wrong when handling data, the likelihood and consequences of those events, and the measures needed to reduce the risks. It supports decisions about systems, working procedures, access, and data sharing.
+
+Information classification and risk assessment should be reviewed when the project or its data handling changes.
+
+#### Data Protection Impact Assessment (DPIA)
+
+A DPIA is a specific assessment required under GDPR when planned processing is likely to result in a high risk to individuals’ rights and freedoms. Factors such as large-scale processing of sensitive personal data, combining datasets, or using new technologies can make a DPIA necessary.
+
+The assessment describes the processing, considers its necessity and proportionality, evaluates risks to individuals, and identifies safeguards. A required DPIA must be completed before the relevant processing begins. A general risk assessment does not replace it. Consult your institution’s data protection support function to assess whether a DPIA is needed.
+
+### Agreements between organisations
+
+#### Collaboration agreement
+
+Collaboration agreements establish how organisations will work together in a research project. They define the partners’ responsibilities and address matters such as funding, ownership of research results, publication rights, data access, and data management.
+
+These arrangements should be discussed early in the project. Data protection and data sharing provisions may be included in the collaboration agreement or documented separately.
+
+#### Joint Controllership Agreement (JCA)
+
+When two or more organisations jointly determine the purposes and means of processing personal data, they are joint controllers. Under Article 26 GDPR, they must establish an arrangement setting out their respective data protection responsibilities, including informing participants and responding to requests to exercise their rights. This arrangement can form part of the collaboration agreement or be documented separately.
+
+#### Data Processing Agreement
+
+A DPA is required when a data processor processes personal data on behalf of a data controller. For example, this applies when an external analysis service processes personal data on behalf of the research organisation. The agreement sets out the processing instructions, responsibilities, and safeguards, including confidentiality, security, assistance to the controller, and arrangements for returning or deleting data.
+
+If the processor engages a sub-processor, appropriate authorisation and contractual arrangements must also be in place.
+
+#### Data sharing or transfer agreement
+
+A data sharing or transfer agreement can document the conditions for sharing data between organisations acting as separate data controllers. It may specify which data are shared, permitted uses, responsibilities, access restrictions, security measures, and retention or deletion arrangements.
+
+Institutions may use names such as Data Sharing Agreement or Data Transfer Agreement. These terms are not defined in GDPR, and a separate agreement with either title is not automatically required for every disclosure between controllers. Data sharing conditions may instead be included in a collaboration agreement. Each controller must nevertheless ensure that its sharing and use of the data are lawful.
+
+#### International transfers of personal data
+
+International collaboration may require additional assessments and safeguards when personal data are transferred or made accessible to recipients outside the EU/EEA. This can include remote access from another country.
+
+Consult your institution’s legal or data protection support functions before such transfers take place. They can help identify the applicable requirements, assess the proposed arrangements, and establish any necessary safeguards and agreements.
+
+### In practice
+
+These documents and agreements are often interconnected and should be considered early in the project planning phase.
+
+For example:
+
+- Check that the planned activities fall within the scope of the ethical approval
+- Agreements need to be in place before data can be processed or shared
+- Risk assessments can help determine appropriate security measures
+
+Researchers usually do not prepare all the documentation on their own. Institutional support functions, such as the Research Data Office, Legal Affairs Division and Information Security Officers, can often provide guidance, templates, and support.
+
+::: {.callout-note}
+## Key takeaway
+
+Proper documentation is essential to ensuring that research involving personal data is ethical, lawful, and well governed.
+:::
+
+## A checklist for planning your project
+
+Review the following questions before collecting or processing personal data.
+
+### 1. Purpose and legal basis
+
+Why are personal data needed, and what is the legal basis for processing them under the GDPR? Consent to participate in research does not automatically provide a legal basis for processing personal data. Additional legal requirements apply when processing sensitive personal data, such as health or genetic data.
+
+### 2. Data Management Plan
+
+Have you created a Data Management Plan covering how you will collect, organise, store, protect, share, preserve, or delete the data? Have you identified the relevant responsibilities, documentation, and support needs in the DMP?
+
+### 3. Roles and responsibilities
+
+Who is the data controller? Are data processors, sub-processors, or joint data controllers involved? Clarifying responsibilities early helps ensure accountability throughout the project.
+
+### 4. Ethical approval and participant consent
+
+Does the project involve personal data or sensitive personal data, such as health or genetic data? Has the project received the necessary ethical approval? What information has been provided to participants, and what have they consented to? Is the data anonymised or pseudonymised?
+
+### 5. Agreements
+
+Which arrangements apply to your project? Consider collaboration, joint controllership, data processing, sub-processing, and data sharing. Have you put the necessary agreements in place?
+
+### 6. Risk assessment and DPIA
+
+Does the planned data processing pose a high risk to the rights and freedoms of the research participants? If so, a Data Protection Impact Assessment (DPIA) is required to identify risks and define measures to reduce them.
+
+### 7. Documentation (ROPA)
+
+Has the processing been properly documented? Depending on your organisation's responsibilities, this may include maintaining or contributing information to a Record of Processing Activities (ROPA), which documents how and why personal data are processed.
+
+### 8. Secure storage
+
+Where will the data be stored? Who will have access? How will confidentiality, integrity, and appropriate security measures be maintained throughout the data lifecycle?
+
+### 9. Sharing and archiving
+
+Can the data be shared with collaborators or deposited in a repository? Under what conditions? What will happen to the data once the project has ended, and how long should it be retained?
+
+::: {.callout-tip}
+## Clarify open questions
+
+Resolve any open questions with the relevant support function before you proceed.
+:::
+
+### In practice
+
+This checklist should be reviewed during the planning stage—not after data collection has begun. Many of these activities, such as obtaining ethical approval, carrying out a DPIA, or establishing the necessary agreements, can take considerable time and can’t be rectified in retrospect.
+
+You will rarely need to address all these issues on your own. Your institution's support functions—such as the Research Data Office, Legal Affairs Division, or information security specialists—can help you determine which requirements apply to your project and ensure that the necessary documentation and safeguards are in place before you begin.
+<!-- Insert Figure 2 here. Caption: Workflow for handling personal data responsibly. -->
+
+## Plan early
+
+Many problems can be avoided if roles, documentation, and risks are discussed early.
+
+A useful reminder is:
+
+**Plan first.** This protects research participants, the research team, and the institution.
+
+Put the required approvals, agreements, participant information, and secure storage arrangements in place before collecting data.
+
+## Reflection and knowledge check
+
+Before continuing to the exercise, consider the following questions. Try to formulate your own answer before reading the points provided.
+
+### 1. Why should the research principal and data controller be identified early?
+
+These roles involve different responsibilities:
+
+- the research principal has overall organisational responsibility for the research
+- the data controller determines why and how personal data are processed
+- the same organisation may hold both roles, but this should not be assumed
+- several research principals or controllers may be involved
+
+If these roles are unclear, important ethical review and data-protection responsibilities may be overlooked.
+
+### 2. How can creating a Data Management Plan help at the beginning of a project?
+
+A Data Management Plan (DMP) can help the research team identify:
+
+- what data will be collected or created
+- where and how the data will be stored
+- who should have access to the data
+- what security measures are needed
+- which documentation and agreements are required
+- how the data will be analysed, shared, preserved, or deleted
+
+The DMP should be reviewed and updated while the project proceeds.
+
+### 3. Why is a Data Processing Agreement important?
+
+Where a Data Processing Agreement is required, failing to establish an appropriate agreement:
+
+- breaches the requirements of Article 28 GDPR
+- can leave practical arrangements for security, incident reporting, and assistance to the controller unclear
+- increases the risk of misunderstandings about permitted processing and the controller’s instructions
+- makes it harder to demonstrate that appropriate contractual safeguards are in place.
+
+Unclear instructions and inadequate safeguards can contribute to personal data breaches. GDPR infringements may lead to corrective measures or administrative fines. Individuals who suffer material or non-material damage as a result of an infringement may also be entitled to compensation.
+
+### 4. Why might genetic data require additional protection?
+
+Genetic data:
+
+- are classified as a special category of personal data under the GDPR
+- may be highly identifying and difficult to anonymise
+- reveal information about health and biological characteristics of the data subject
+- may also reveal information about biological relatives
+- could potentially be misused or lead to discrimination
+
+These characteristics increase the possible consequences of unauthorised access, disclosure, or re-identification.
+
+Sharing genetic data in Sweden also requires consideration of secrecy rules. When held by a public authority, such as a public university, genetic data may be protected under the Public Access to Information and Secrecy Act (Offentlighets- och sekretesslagen, OSL). Applicable secrecy provisions can restrict disclosure, making sharing legally complex. Before sharing, the institution must assess whether disclosure is permitted under OSL and whether the sharing complies with the GDPR. Consult your institution’s legal support function early.
+
+### 5. Who is responsible if a data processor or sub-processor makes a mistake?
+
+Responsibility depends on what happened and which obligations were breached.
+
+The data controller must:
+
+- select data processors that provide sufficient safeguards
+- give clear and documented instructions
+- ensure that appropriate agreements are in place
+- monitor whether the processing complies with those instructions
+
+Data processors and sub-processors also have their own responsibilities under the GDPR and may be accountable if they breach their legal obligations or act outside the data controller’s instructions.
+
+### 6. What should be considered before sharing data with another research group?
+
+Sharing sensitive personal data with another research group in Sweden may be possible, but an agreement alone does not make the sharing lawful. Before sharing, the organisations to which the researchers belong must confirm:
+
+- that the disclosure is permitted under the Public Access to Information and Secrecy Act (OSL), where applicable
+- that the sharing is covered by the ethical approval and the research purpose
+- that there is an appropriate legal basis
+- that any agreement required for the proposed sharing is in place
+- that confidentiality and secrecy requirements have been assessed
+- that only the necessary data are shared
+- that appropriate security measures are used
+
+Sharing data with researchers in another country can be more complicated, particularly when the recipient is outside the EU/EEA. The project may need to consider GDPR international-transfer requirements, Swedish law, the recipient country’s laws, ethical approval, and additional safeguards.
+
+Researchers should consult their organisation’s Legal Affairs Division and information-security specialists before sharing personal data internationally. The data controller remains responsible for protecting personal data when it is shared or made available for further research.
+
+:::: {.callout-tip collapse="true"}
+## Exercise
+
+### A genomic research project
+
+A research group at a Swedish university and a regional hospital want to investigate whether particular genetic variants are associated with differences in response to a commonly used medication.
+
+They plan to:
+
+- jointly plan the research project
+- recruit adult research participants through the hospital
+- collect biological samples and health information at the hospital
+- generate genomic data from the samples
+- store the data in a secure computing environment approved for sensitive personal data
+- use an external bioinformatics service to perform specific analyses on their behalf
+- allow the bioinformatics service to use a separate secure-storage provider to store and process the data during the analysis
+- allow access only to authorised researchers and authorised personnel from the service providers, where necessary
+
+The university and hospital jointly determine the purpose of the research and the essential arrangements for processing the personal data.
+
+The external bioinformatics service will only analyse the data according to documented instructions. It will not use the data for its own purposes.
+
+### Task
+
+Discuss the following questions:
+
+1. **Who has which role?**
+   - Which organisations are the research principals?
+   - Who is the responsible researcher?
+   - Which organisations are the data controllers?
+   - Who is the data processor?
+   - Is there a sub-processor?
+   - Who are the research participants and data subjects?
+2. **What should be prepared before the project begins?**
+   - What roles and responsibilities must be clarified?
+   - What documentation and agreements are needed?
+3. **What are the main risks?**
+   - Why do genomic data require special care?
+   - What measures could reduce the risks?
+4. **Who can provide support and advice?**
+
+**Assumption:** The university and hospital jointly determine why and how the personal data will be processed. The project has no international partners or transfers outside the EU/EEA.
+
+::: {.callout-note collapse="true"}
+### Suggested answers
+
+#### 1. Who has which role?
+
+**Research principals**
+
+The university and the hospital are research principals because parts of the research are conducted within both organisations. Each research principal is responsible for the part of the project conducted within their own organisation.
+
+The university and hospital should agree on which organisation will submit the ethical review application on behalf of the project. The other organisation should be identified as a participating research principal.
+
+**Responsible researcher**
+
+The researcher with overarching scientific responsibility for the project is the responsible researcher. This person leads the research and is the primary point of contact for the Swedish Ethical Review Authority and research participants (data subjects). The scenario does not name this person. The organisations should identify one suitably qualified researcher for the whole project. This could be the university principal investigator (PI), a hospital clinician, or a researcher affiliated with both organisations.
+
+**Authorised representative**
+
+An authorised representative represents the research principal in the ethical review process and signs the application on behalf of the organisation.
+
+This may, for example, be a head of department, clinic manager, or another authorised manager.
+
+**Joint data controllers**
+
+The university and hospital are joint data controllers because they jointly decide:
+
+- The purpose of the processing of personal data
+- why the personal data are needed
+- what personal data will be collected
+- how the genomic and health data will be used
+- the essential arrangements for storing and analysing the data
+
+The university and hospital must clearly divide and document their respective data-protection responsibilities.
+
+For example, they should clarify:
+
+- which party provides information to the participants
+- which party handles requests from data subjects
+- which party controls access to the data
+- which party reports and manages a personal data breach
+
+**Data processor**
+
+The external bioinformatics service is a data processor because it analyses personal data on behalf of the university and hospital.
+
+The data processor:
+
+- follows documented instructions
+- does not use the data for its own purposes
+- must apply appropriate security measures
+- must handle the data according to instructions in a Data Processing Agreement
+
+The university and hospital remain accountable for the processing even when the analysis is performed by the data processor.
+
+**Sub-processor**
+
+The secure storage provider is a data sub-processor because it is engaged by the bioinformatics service to store and process data as part of the analysis. The sub-processor:
+
+- processes data on behalf of the bioinformatics service
+- must follow documented instructions
+- does not use the data for its own purposes
+- must apply appropriate security measures
+- must be covered by a written sub-processing agreement
+
+The university and hospital must authorise the bioinformatics service to engage the sub-processor. The bioinformatics service (data processor) remains responsible to the joint controllers for ensuring that the sub-processor complies with the required data-protection obligations.
+
+**Research participants and data subjects**
+
+The adults who provide biological samples and health information are research participants. They are also data subjects because the project processes their personal data.
+
+#### 2. What should be prepared before the project begins?
+
+The university and hospital should clarify:
+
+- what the collaboration agreement needs to cover
+- their responsibilities as research principals
+- who is the authorised representative
+- who is the responsible researcher
+- their respective responsibilities as joint data controllers
+- who will recruit and inform participants
+- who will collect the samples and health information
+- who may access the genomic and health data
+- what analyses the data processor will perform
+- whether the bioinformatics service uses any sub-processors
+- who is responsible for storage, security, documentation, and data-subject requests
+
+Basic documentation may include:
+
+- ethical approval (legal requirement)
+- clear participant information and documentation of consent to participate (legal requirement)
+- a documented GDPR legal basis and an applicable condition for processing special categories of personal data
+- a Data Management Plan
+- an Article 26 joint controllership arrangement between the university and hospital
+- a Data Processing Agreement with the bioinformatics service (legal requirement)
+- a Sub-Processing Agreement between the bioinformatics service and the storage provider (legal requirement)
+- a description of how access to the data will be controlled
+- a plan for secure data transfers between the hospital, university, and data processor
+- a plan for storage, retention, preservation, and deletion
+
+The required approvals, documentation, and agreements should be in place before samples and personal data are collected or transferred.
+
+#### 3. What are the main risks?
+
+Genomic data require special care because they:
+
+- are a special category of personal data under the GDPR when they qualify as genetic data
+- can be highly identifying, even after direct identifiers have been removed
+- may reveal information about biological relatives
+
+Possible risks include:
+
+- unauthorised access
+- re-identification of participants
+- accidental disclosure or loss of data
+- insecure transfer of data between the hospital, university, and processor
+- unclear responsibilities between the university and the hospital
+- use of the personal data beyond the approved research purpose
+- using a sub-processor without the joint controllers’ authorisation
+- unauthorised administrative access by the storage provider
+- retention of the data for longer than necessary
+
+These risks can be reduced by:
+
+- collecting only the personal data needed for the research
+- doing an information classification
+- using approved secure systems
+- limiting access to personal data to authorised individuals
+- pseudonymising the data where possible as soon as possible
+- using secure methods to transfer the personal data
+- clearly documenting the responsibilities of the joint controllers
+- providing documented instructions to the Processor through a Data Processing Agreement
+- approving the sub-processor before processing begins
+- documenting the sub-processor’s role and responsibilities
+- verifying where the personal data will be stored and processed
+- establishing the necessary agreements
+- documenting access and important decisions
+- following the Data Management Plan and ethical approval
+
+#### 4. Who can provide support and advice?
+
+The researchers may contact:
+
+- a Research Data Office or Data Steward for the Data Management Plan and data management questions
+- the organisations’ ethical-review support functions for ethical review requirements
+- the Legal Offices for the joint-controller agreement and Data Processing Agreement and for GDPR and questions regarding the processing of personal data.
+- the Information Security or IT Security Teams for secure storage, access, and data transfers
+- the relevant bioinformatics or research infrastructure support function for advice about analysis workflows and computing resources
+
+:::
+
+### Key message
+
+The university and hospital are each responsible for the research conducted within their organisation.
+
+They are also joint controllers of the personal data because they jointly determine why and how the genomic and health data will be processed.
+
+The external bioinformatics service is a data processor and may analyse data only in accordance with documented instructions. The secure-storage provider is a sub-processor because it is engaged by the bioinformatics service to support the analysis. The sub-processor must be authorised, documented, and subject to appropriate data-protection obligations before it processes the data.
+
+It is important to remember that responsibilities, safeguards, and agreements must be clarified before the research begins.
+
+::::
+
+
+

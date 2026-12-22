@@ -1,9 +1,0 @@
----
-title: "Module 2"
-order: 1
----
-
-<br>
-
-## In this module
-

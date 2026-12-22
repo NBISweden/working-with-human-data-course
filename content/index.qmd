@@ -9,7 +9,7 @@ Here you can find the 5 modules of the course "Working with Human data"
 The modules are the following:
 
 - [**Module 1 – Legal Frameworks for Personal Data:**](/content/module-1/introduction.qmd) 
-- [**Module 2 – Roles, Responsibilities, and Documentation When Working with Personal Data:**](/content/module-2/introduction.qmd) 
+- [**Module 2 – Roles, Responsibilities, and Documentation When Working with Personal Data:**](/content/module-2/Content-module-2.qmd) 
 - [**Module 3 – Working Securely with Sensitive Human Data:**](/content/module-3/introduction.qmd) 
 - [**Module 4 – Making Correct Decisions when Working with Human Data (especially personal data):**](/content/module-4/Content-module-4.qmd) 
 - [**Module 5 – Depositing and Accessing Data in FEGA Sweden:**](/content/module-5/introduction.qmd) 
