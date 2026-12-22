@@ -15,7 +15,7 @@ The module introduces a **practical decision guide** to help researchers identif
 
 ## Core question
 
-By the end of this module, you should be able to answer:
+By the end of this module, you should be able to answer this question.
 
 **What questions should I ask when working with human data, and where can I find appropriate guidance or support when I am unsure?**
 
@@ -121,7 +121,9 @@ A common source of confusion is the difference between pseudonymisation and anon
 
 If the answer is yes, the data are **pseudonymised** — not anonymised. Note that this is true even if you do not have access to the key.
 
-**Note:** Pseudonymised personal data remains personal data.
+::: {.callout-note}
+Pseudonymised personal data remains personal data.
+:::
 
 #### An early classification pathway is the following :
 
@@ -301,8 +303,11 @@ Depending on your question, relevant support functions may include:
 
 → Consult the relevant ethics guidance [IMY Swedish Authority of Private protection](https://www.imy.se/en/about-us/contact-us/) and your institution's research-ethics support. You can also contact your university’s RDO or Data Protection Office (DPO).
 
-**Note:** Institutional support helps you determine what applies to your specific project. The names and responsibilities of these support functions differ between institutions. Researchers should identify the corresponding services at their own university or organisation.
+::: {.callout-note}
+Institutional support helps you determine what applies to your specific project. The names and responsibilities of these support functions differ between institutions. Researchers should identify the corresponding services at their own university or organisation.
+:::
 
+::: {.callout-tip collapse="true"}
 ## Case Study
 
 ### Making Decisions in a Life Science Research Project
@@ -626,3 +631,6 @@ At project closure:
 - data files that are not underlying the findings are deleted;
 - other data files are archived according to the university's archiving policy;
 - important project documentation, including GDPR documentation, is archived.
+:::
+
+
