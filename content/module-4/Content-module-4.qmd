@@ -277,27 +277,27 @@ Your university or research organisation should usually be the **first place to 
 
 Depending on your question, relevant support functions may include:
 
-##### I need to understand a concept or a good practice
+**I need to understand a concept or a good practice**
 
 → Start with [RDMkit](https://rdmkit.elixir-europe.org/) , [Scilifelab RDM Guidelines](https://data-guidelines.scilifelab.se/) or relevant institutional guidelines. Data steward at NBIS can help you, too.
 
-##### I need to know my institution's procedure or approved solution
+**I need to know my institution's procedure or approved solution**
 
 → Contact the relevant support function at your institution, such as a Research Data Office (RDO) or similar function.
 
-##### I have a GDPR or personal-data question
+**I have a GDPR or personal-data question**
 
 → Consult institutional data-protection guidance and contact the legal affairs division
 
-##### I have a contract or agreement question
+**I have a contract or agreement question**
 
 → Contact the institution's legal affairs division.
 
-##### I am unsure about security, storage or an analysis platform
+**I am unsure about security, storage or an analysis platform**
 
 → Contact IT/information-security support.
 
-##### I am unsure whether my ethical approval covers what I plan to do
+**I am unsure whether my ethical approval covers what I plan to do**
 
 → Consult the relevant ethics guidance [IMY Swedish Authority of Private protection](https://www.imy.se/en/about-us/contact-us/) and your institution's research-ethics support. You can also contact your university’s RDO or Data Protection Office (DPO).
 
@@ -360,7 +360,7 @@ At this stage, it should be useful to begin considering the different datasets o
 
 Melissa recognises that her project involves different types of information and material with different characteristics. In particular, the project includes **health record information and RNA sequencing data**, as well as the biological material from which the sequencing data are generated. Identifying these separately is important because the next step is to determine **what kind of data they are**.
 
-#### Stage 2: Classify the data
+#### **Stage 2: Classify the data**
 
 Melissa now applies the classification pathway introduced earlier in the module.
 
@@ -394,7 +394,7 @@ Pseudonymisation makes it more difficult to link information to an individual, b
 - Why does replacing a personal identity number with a code not make these data anonymous?
 - Would the classification change if no information that could allow re-identification existed?
 
-#### Stage 3: Identify organisations and roles
+#### **Stage 3: Identify organisations and roles**
 
 The next step is to identify which organisations are involved in the project and what roles they have in relation to the processing of personal data.
 
@@ -441,7 +441,7 @@ The external sequencing facility performs sequencing for the research project ac
 
 This assessment is important because the external organisation's role determines what needs to be put in place before data or samples are transferred.
 
-#### Stage 4: Establish the purpose and legal basis
+#### **Stage 4: Establish the purpose and legal basis**
 
 Melissa now needs to clearly establish **why personal data is being processed**.
 
@@ -460,7 +460,7 @@ She also needs to determine the lawful ground for processing the personal data. 
 
 This is also where Melissa should consider **data minimisation**: personal data should not be collected simply because they might be useful later. They should be necessary for the defined research purpose.
 
-#### Stage 5: Plan ethics approval and participant information
+#### **Stage 5: Plan ethics approval and participant information**
 
 Now that Melissa understands what kind of data the project involves, she needs to consider the ethical requirements **before data collection begins**.
 
@@ -478,7 +478,7 @@ Before Melissa starts collecting samples and data:
 
 Ethical approval and participant information should be considered **before the research activity begins**. If the project later changes, Melissa would need to consider whether the planned activities are still covered by the existing ethical approval or if an additional assessment or an amendment is required.
 
-#### Stage 6: Check access, agreements and sharing
+#### **Stage 6: Check access, agreements and sharing**
 
 Melissa now needs to consider who needs access to the data, under what conditions, and what arrangements need to be in place before data are processed or shared.
 
@@ -538,7 +538,7 @@ This illustrates an important point:
 
 **Access and sharing should be appropriate to the purpose, role of the recipient, and sensitivity of the data. Different data within the same research project may therefore require different access and sharing arrangements.**
 
-#### Stage 7: Assess risks and safeguards
+#### **Stage 7: Assess risks and safeguards**
 
 Even when the research is legally and ethically permitted, Melissa still needs to consider:
 
@@ -593,7 +593,7 @@ During the risk analysis, Melissa identifies two particularly important factors:
 
 Based on the risk analysis, Melissa decides to perform a **Data Protection Impact Assessment (DPIA)** using a tool provided by her university.
 
-#### Stage 8: Plan what happens after the project
+#### **Stage 8: Plan what happens after the project**
 
 The research paper has been completed, and the relevant research data have been deposited.
 
