@@ -1,0 +1,1772 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.3.340">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Module 2</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../img/favicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 20,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body>
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#roles-responsibilities-and-documentation-when-working-with-personal-data" id="toc-roles-responsibilities-and-documentation-when-working-with-personal-data" class="nav-link active" data-scroll-target="#roles-responsibilities-and-documentation-when-working-with-personal-data">Roles, Responsibilities, and Documentation When Working with Personal Data</a>
+  <ul class="collapse">
+  <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#core-question" id="toc-core-question" class="nav-link" data-scroll-target="#core-question">Core question</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#why-personal-data-need-special-care" id="toc-why-personal-data-need-special-care" class="nav-link" data-scroll-target="#why-personal-data-need-special-care">Why personal data need special care</a></li>
+  <li><a href="#roles-and-responsibilities" id="toc-roles-and-responsibilities" class="nav-link" data-scroll-target="#roles-and-responsibilities">Roles and responsibilities</a></li>
+  <li><a href="#where-can-you-get-help" id="toc-where-can-you-get-help" class="nav-link" data-scroll-target="#where-can-you-get-help">Where can you get help?</a></li>
+  <li><a href="#required-documentation-assessments-and-agreements" id="toc-required-documentation-assessments-and-agreements" class="nav-link" data-scroll-target="#required-documentation-assessments-and-agreements">Required documentation, assessments, and agreements</a></li>
+  <li><a href="#a-checklist-for-planning-your-project" id="toc-a-checklist-for-planning-your-project" class="nav-link" data-scroll-target="#a-checklist-for-planning-your-project">A checklist for planning your project</a></li>
+  <li><a href="#plan-early" id="toc-plan-early" class="nav-link" data-scroll-target="#plan-early">Plan early</a></li>
+  <li><a href="#reflection-and-knowledge-check" id="toc-reflection-and-knowledge-check" class="nav-link" data-scroll-target="#reflection-and-knowledge-check">Reflection and knowledge check</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content">
+
+<div class="course-content-page-shell">
+
+<div class="template-banner previous-instance-banner" data-instance="2702" hidden="">
+<p><strong>This is an older instance of this training.</strong> For the latest information, visit the newest training instance: <a href="#"><span data-current-label=""></span> →</a></p>
+</div>
+<script>
+(function () {
+  var banner = document.currentScript.previousElementSibling;
+  var slug = banner && banner.dataset.instance;
+  if (!slug || !window.fetch) {
+    return;
+  }
+
+  var path = window.location.pathname;
+  var position = path.indexOf("/" + slug + "/");
+  if (position < 0) {
+    return;
+  }
+
+  var root = window.location.origin + path.slice(0, position + 1);
+
+  fetch(root + "instances.json", { cache: "no-cache" })
+    .then(function (response) {
+      return response.ok ? response.json() : null;
+    })
+    .then(function (data) {
+      var instances = (data && data.instances) || [];
+      var self = instances.filter(function (item) {
+        return item.slug === slug;
+      })[0];
+      var current = instances.filter(function (item) {
+        return item.status === "current";
+      })[0];
+
+      if (!self || !current || self.status !== "previous") {
+        return;
+      }
+
+      var link = banner.querySelector("a");
+      link.href = new URL(current.url, root).href;
+      banner.querySelector("[data-current-label]").textContent = current.label;
+      banner.hidden = false;
+    })
+    .catch(function () {});
+})();
+</script>
+
+
+    <div class="course-navbar">
+
+        <div class="course-navbar-layout">
+
+            <div class="course-navbar-content">
+
+                <div class="course-navbar-title">
+
+<h1>Working with Human data</h1>
+
+                </div>
+
+                <div class="course-navbar-menu">
+
+                    <div class="course-navbar-links">
+
+<a class="course-navbar-link" href="../../index.html" data-page="index.qmd">Overview</a>
+<a class="course-navbar-link" href="../../content/index.html" data-page="content/index.qmd">Content</a>
+<div class="course-navbar-dropdown">
+<button class="course-navbar-link course-navbar-dropdown-toggle" type="button" aria-haspopup="true">Information<i class="bi bi-chevron-down course-navbar-dropdown-icon"></i></button>
+<div class="course-navbar-dropdown-menu">
+<a class="course-navbar-dropdown-link" href="../../resources.html" data-page="resources.qmd">Resources</a>
+<a class="course-navbar-dropdown-link" href="../../team.html" data-page="team.qmd">Team</a>
+<a class="course-navbar-dropdown-link" href="../../syllabus.html" data-page="syllabus.qmd">Syllabus</a>
+</div>
+</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="course-navbar-brand">
+
+<img src="" data-course-asset="img/nbis-neg.png" alt="NBIS" class="course-navbar-logo" style="height: 40px; width: auto;">
+<img src="" data-course-asset="img/scilifelab-logo-full-neg.png" alt="SciLifeLab" class="course-navbar-logo course-navbar-logo-full" style="height: 46px; width: auto;">
+<img src="" data-course-asset="img/scilifelab-logo-neg.png" alt="" class="course-navbar-logo course-navbar-logo-symbol" style="height: 46px; width: auto;">
+
+            </div>
+
+        </div>
+
+    </div>
+
+<nav class="course-content-navigation" aria-label="Course content">
+    <div class="course-content-navigation-inner">
+        <button class="course-content-navigation-arrow course-content-navigation-arrow-left" type="button" tabindex="-1" aria-hidden="true">
+            <i class="bi bi-chevron-left"></i>
+        </button>
+        <div class="course-content-navigation-scroll">
+<a class="course-content-navigation-toggle course-content-navigation-introduction" href="" data-content-page="index.html">
+    Introduction
+</a>
+<div class="course-content-navigation-dropdown">
+    <button class="course-content-navigation-toggle" type="button" aria-haspopup="true" aria-expanded="false" title="Legal Frameworks for Personal Data">
+        Module 1
+        <i class="bi bi-chevron-down course-content-navigation-icon"></i>
+    </button>
+    <div class="course-content-navigation-menu">
+<a class="course-content-navigation-link" href="" data-content-page="module-1/introduction.html">
+    Module 1
+</a>
+</div>
+</div>
+<div class="course-content-navigation-dropdown">
+    <button class="course-content-navigation-toggle" type="button" aria-haspopup="true" aria-expanded="false" title="Roles, Responsibilities, and Documentation When Working with Personal Data">
+        Module 2
+        <i class="bi bi-chevron-down course-content-navigation-icon"></i>
+    </button>
+    <div class="course-content-navigation-menu">
+<a class="course-content-navigation-link" href="" data-content-page="module-2/Content-module-2.html">
+    Module 2
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="module-2/References module-2.html">
+    References
+</a>
+</div>
+</div>
+<div class="course-content-navigation-dropdown">
+    <button class="course-content-navigation-toggle" type="button" aria-haspopup="true" aria-expanded="false" title="Working Securely with Sensitive Human Data">
+        Module 3
+        <i class="bi bi-chevron-down course-content-navigation-icon"></i>
+    </button>
+    <div class="course-content-navigation-menu">
+<a class="course-content-navigation-link" href="" data-content-page="module-3/introduction.html">
+    Module 3
+</a>
+</div>
+</div>
+<div class="course-content-navigation-dropdown">
+    <button class="course-content-navigation-toggle" type="button" aria-haspopup="true" aria-expanded="false" title="Making Correct Decisions when Working with Human Data (especially personal data)">
+        Module 4
+        <i class="bi bi-chevron-down course-content-navigation-icon"></i>
+    </button>
+    <div class="course-content-navigation-menu">
+<a class="course-content-navigation-link" href="" data-content-page="module-4/Content-module-4.html">
+    Module 4
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="module-4/References module-4.html">
+    References
+</a>
+</div>
+</div>
+<div class="course-content-navigation-dropdown">
+    <button class="course-content-navigation-toggle" type="button" aria-haspopup="true" aria-expanded="false" title="Depositing and Accessing Data in FEGA Sweden">
+        Module 5
+        <i class="bi bi-chevron-down course-content-navigation-icon"></i>
+    </button>
+    <div class="course-content-navigation-menu">
+<a class="course-content-navigation-link" href="" data-content-page="module-5/introduction.html">
+    Module 5
+</a>
+</div>
+</div>
+</div>
+        <button class="course-content-navigation-arrow course-content-navigation-arrow-right" type="button" tabindex="-1" aria-hidden="true">
+            <i class="bi bi-chevron-right"></i>
+        </button>
+    </div>
+</nav></div>
+
+<script>
+
+document.documentElement.classList.add("course-content-page");
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const pageShell = document.querySelector(
+        ".course-content-page-shell"
+    );
+
+    const footer = document.querySelector(".landing-footer");
+
+
+    /*
+     * Move the generated content-page site chrome
+     * outside Quarto's main-content / TOC grid.
+     */
+
+    if (pageShell) {
+        const quartoContent =
+            document.querySelector("#quarto-content");
+
+        if (quartoContent) {
+            document.body.insertBefore(
+                pageShell,
+                quartoContent
+            );
+        } else {
+            document.body.insertBefore(
+                pageShell,
+                document.body.firstChild
+            );
+        }
+    }
+
+    const quartoGrid = document.querySelector("#quarto-content");
+
+    if (footer) {
+        (quartoGrid || document.body).appendChild(footer);
+    }
+
+    const pathname = window.location.pathname;
+    const contentMarker = "/content/";
+
+    const siteRoot = pathname.includes(contentMarker)
+        ? pathname.split(contentMarker)[0] + "/"
+        : "/";
+
+    const contentPath = pathname.includes(contentMarker)
+        ? pathname.split(contentMarker)[1].replace(/^\/+|\/+$/g, "")
+        : "";
+
+    const currentContentPage =
+        !contentPath || contentPath === "index"
+            ? "index.html"
+            : contentPath;
+
+    /*
+     * --------------------------------------------------------------------------
+     * Course content navigation links
+     * --------------------------------------------------------------------------
+     */
+    document.querySelectorAll(
+        ".course-content-navigation a[data-content-page]"
+    ).forEach(function (link) {
+        const page = link.dataset.contentPage;
+        const href = siteRoot + "content/" + page;
+
+        link.href = href;
+
+        if (currentContentPage === page) {
+            if (link.classList.contains(
+                "course-content-navigation-introduction"
+            )) {
+                link.classList.add(
+                    "course-content-navigation-toggle-active"
+                );
+            } else {
+                link.classList.add(
+                    "course-content-navigation-link-active"
+                );
+
+                const dropdown = link.closest(
+                    ".course-content-navigation-dropdown"
+                );
+
+                if (dropdown) {
+                    const toggle = dropdown.querySelector(
+                        ".course-content-navigation-toggle"
+                    );
+
+                    if (toggle) {
+                        toggle.classList.add(
+                            "course-content-navigation-toggle-active"
+                        );
+                    }
+                }
+            }
+        }
+    });
+
+    /*
+     * --------------------------------------------------------------------------
+     * Previous / next page navigation
+     * Show only the navigation for the current content page.
+     * --------------------------------------------------------------------------
+     */
+    document.querySelectorAll(
+        ".course-content-next-navigation[data-content-next-from]"
+    ).forEach(function (navigation) {
+        const isCurrentPage =
+            navigation.dataset.contentNextFrom === currentContentPage;
+
+        navigation.hidden = !isCurrentPage;
+
+        if (isCurrentPage) {
+            navigation.querySelectorAll(
+                "a[data-content-navigation-page]"
+            ).forEach(function (link) {
+                link.href =
+                    siteRoot + "content/" +
+                    link.dataset.contentNavigationPage;
+            });
+        }
+    });
+
+    /*
+     * Move the active navigation outside Quarto's content grid,
+     * directly before the footer.
+     */
+    const activePageNavigation = document.querySelector(
+        ".course-content-next-navigation:not([hidden])"
+    );
+
+    if (activePageNavigation) {
+        const pageFooter = document.querySelector(".landing-footer");
+        
+        if (pageFooter) {
+            pageFooter.parentNode.insertBefore(
+                activePageNavigation,
+                pageFooter
+            );
+        } else {
+            (quartoGrid || document.body).appendChild(activePageNavigation);
+        }
+    }
+
+    /*
+     * --------------------------------------------------------------------------
+     * Main course navbar links
+     * --------------------------------------------------------------------------
+     */
+    const isContentPage = pathname.includes("/content/");
+    const currentPage = pathname.split("/").pop() || "index.html";
+
+    document.querySelectorAll(
+        ".course-navbar-link, .course-navbar-dropdown-link"
+    ).forEach(function (link) {
+        const page = link.dataset.page;
+
+        if (!page) {
+            return;
+        }
+
+        let href;
+
+        if (page === "content/index.qmd") {
+            href = siteRoot + "content/index.html";
+        } else {
+            href = siteRoot + page.replace(".qmd", ".html");
+        }
+
+        link.href = href;
+
+        if (
+            isContentPage
+                ? page === "content/index.qmd"
+                : href.endsWith(currentPage)
+        ) {
+            link.classList.add("course-navbar-link-active");
+        }
+    });
+
+    /*
+     * --------------------------------------------------------------------------
+     * Course assets
+     * --------------------------------------------------------------------------
+     */
+    document.querySelectorAll("[data-course-asset]").forEach(function (image) {
+        image.src = siteRoot + image.dataset.courseAsset;
+    });
+
+    /*
+     * --------------------------------------------------------------------------
+     * Course content dropdowns
+     *
+     * The navigation bar scrolls sideways, which would clip normally
+     * positioned menus, so open menus use position: fixed and are
+     * placed under their toggle here.
+     * --------------------------------------------------------------------------
+     */
+    const contentNavScroll = document.querySelector(
+        ".course-content-navigation-scroll"
+    );
+
+    const contentDropdowns = document.querySelectorAll(
+        ".course-content-navigation-dropdown"
+    );
+
+    function positionContentMenu(dropdown) {
+        const toggle = dropdown.querySelector(
+            ".course-content-navigation-toggle"
+        );
+        const menu = dropdown.querySelector(
+            ".course-content-navigation-menu"
+        );
+
+        if (!toggle || !menu) {
+            return;
+        }
+
+        const rect = toggle.getBoundingClientRect();
+        const maxLeft = window.innerWidth - menu.offsetWidth - 8;
+
+        menu.style.top = (rect.bottom + 4) + "px";
+        menu.style.left = Math.max(8, Math.min(rect.left, maxLeft)) + "px";
+    }
+
+    function closeContentDropdown(dropdown) {
+        dropdown.classList.remove("is-open");
+
+        const toggle = dropdown.querySelector(
+            ".course-content-navigation-toggle"
+        );
+
+        if (toggle) {
+            toggle.setAttribute("aria-expanded", "false");
+        }
+    }
+
+    function closeAllContentDropdowns(except) {
+        document.querySelectorAll(
+            ".course-content-navigation-dropdown.is-open"
+        ).forEach(function (openDropdown) {
+            if (openDropdown !== except) {
+                closeContentDropdown(openDropdown);
+            }
+        });
+    }
+
+    function openContentDropdown(dropdown) {
+        closeAllContentDropdowns(dropdown);
+
+        dropdown.classList.add("is-open");
+
+        const toggle = dropdown.querySelector(
+            ".course-content-navigation-toggle"
+        );
+
+        if (toggle) {
+            toggle.setAttribute("aria-expanded", "true");
+        }
+
+        positionContentMenu(dropdown);
+    }
+
+    contentDropdowns.forEach(function (dropdown) {
+        const toggle = dropdown.querySelector(
+            ".course-content-navigation-toggle"
+        );
+
+        if (!toggle) {
+            return;
+        }
+
+        let closeTimer = null;
+
+        // Open on hover, for mouse users only.
+        dropdown.addEventListener("pointerenter", function (event) {
+            if (event.pointerType !== "mouse") {
+                return;
+            }
+
+            window.clearTimeout(closeTimer);
+            openContentDropdown(dropdown);
+        });
+
+        // Close shortly after the mouse leaves, so it can cross
+        // the small gap between the toggle and the menu.
+        dropdown.addEventListener("pointerleave", function (event) {
+            if (event.pointerType !== "mouse") {
+                return;
+            }
+
+            closeTimer = window.setTimeout(function () {
+                closeContentDropdown(dropdown);
+            }, 150);
+        });
+
+        // Toggle on click or tap (touchscreens and keyboard).
+        toggle.addEventListener("click", function (event) {
+            event.stopPropagation();
+
+            if (dropdown.classList.contains("is-open")) {
+                closeContentDropdown(dropdown);
+            } else {
+                openContentDropdown(dropdown);
+            }
+        });
+    });
+
+    // Close menus when clicking elsewhere or pressing Escape.
+    document.addEventListener("click", function () {
+        closeAllContentDropdowns(null);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            closeAllContentDropdowns(null);
+        }
+    });
+
+    // Keep open menus under their toggle while scrolling or resizing.
+    function repositionOpenContentMenus() {
+        document.querySelectorAll(
+            ".course-content-navigation-dropdown.is-open"
+        ).forEach(positionContentMenu);
+    }
+
+    window.addEventListener("resize", repositionOpenContentMenus);
+    window.addEventListener(
+        "scroll", repositionOpenContentMenus, { passive: true }
+    );
+
+    if (contentNavScroll) {
+        contentNavScroll.addEventListener(
+            "scroll", repositionOpenContentMenus, { passive: true }
+        );
+
+        // Scroll the current module into view, so it is visible
+        // when the bar is wider than the screen.
+        const activeToggle = contentNavScroll.querySelector(
+            ".course-content-navigation-toggle-active"
+        );
+
+        if (activeToggle) {
+            const activeItem =
+                activeToggle.closest(".course-content-navigation-dropdown")
+                || activeToggle;
+
+            contentNavScroll.scrollLeft =
+                activeItem.offsetLeft
+                - (contentNavScroll.clientWidth - activeItem.offsetWidth) / 2;
+        }
+    }
+
+    /*
+     * --------------------------------------------------------------------------
+     * Content navigation scroll indicators
+     * Show the fade and arrow on each side that has more modules.
+     * --------------------------------------------------------------------------
+     */
+    const contentNav = document.querySelector(".course-content-navigation");
+
+    function updateContentNavArrows() {
+        if (!contentNav || !contentNavScroll) {
+            return;
+        }
+
+        const maxScroll =
+            contentNavScroll.scrollWidth - contentNavScroll.clientWidth;
+
+        contentNav.classList.toggle(
+            "can-scroll-left",
+            contentNavScroll.scrollLeft > 1
+        );
+
+        contentNav.classList.toggle(
+            "can-scroll-right",
+            contentNavScroll.scrollLeft < maxScroll - 1
+        );
+    }
+
+    if (contentNav && contentNavScroll) {
+        contentNav.querySelectorAll(
+            ".course-content-navigation-arrow"
+        ).forEach(function (arrow) {
+            const direction = arrow.classList.contains(
+                "course-content-navigation-arrow-left"
+            ) ? -1 : 1;
+
+            arrow.addEventListener("click", function () {
+                contentNavScroll.scrollBy({
+                    left: direction * contentNavScroll.clientWidth * 0.7,
+                    behavior: "smooth"
+                });
+            });
+        });
+
+        contentNavScroll.addEventListener(
+            "scroll", updateContentNavArrows, { passive: true }
+        );
+        window.addEventListener("resize", updateContentNavArrows);
+
+        // Check again once fonts and images have loaded,
+        // since they can change the width of the modules.
+        window.addEventListener("load", updateContentNavArrows);
+
+        updateContentNavArrows();
+    }
+    
+    /*
+     * --------------------------------------------------------------------------
+     * TOC link navigation and active state
+     * --------------------------------------------------------------------------
+     */
+    function setActiveTocLink(selectedLink) {
+        document.querySelectorAll("#TOC .nav-link").forEach(function (link) {
+            link.classList.remove("active");
+            link.removeAttribute("aria-current");
+        });
+
+        selectedLink.classList.add("active");
+        selectedLink.setAttribute("aria-current", "location");
+    }
+
+    // Start with the first TOC item active when the page opens at the top.
+    window.addEventListener("load", function () {
+        const firstTocLink = document.querySelector("#TOC .nav-link");
+
+        if (firstTocLink && window.scrollY < 10) {
+            setActiveTocLink(firstTocLink);
+        }
+    });
+
+    // Navigate to and activate the selected section when a TOC item is clicked.
+    document.addEventListener("click", function (event) {
+        const link = event.target.closest(
+            '#TOC a[data-scroll-target]'
+        );
+
+        if (!link) {
+            return;
+        }
+
+        const target = document.querySelector(link.dataset.scrollTarget);
+
+        if (!target) {
+            return;
+        }
+
+        event.preventDefault();
+
+        history.pushState(null, "", link.href);
+
+        target.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+        // Set it again after Quarto has processed the click.
+        setActiveTocLink(link);
+
+        window.setTimeout(function () {
+            setActiveTocLink(link);
+        }, 150);
+    }, true);
+});
+</script><script>
+(function () {
+  var training = "Working with Human data";
+
+  function apply() {
+    var path = window.location.pathname;
+    if (path.slice(-1) === "/") {
+      path += "index.html";
+    }
+
+    // The navigation link whose page this is. The longest match wins,
+    // so content/index.html is not taken for the overview page.
+    var best = null;
+    document.querySelectorAll("[data-page]").forEach(function (link) {
+      var target = "/" + link.dataset.page.replace(/\.qmd$/, ".html");
+      if (path.slice(-target.length) === target &&
+          (!best || target.length > best.target.length)) {
+        best = { target: target, label: link.textContent.trim() };
+      }
+    });
+
+    var page;
+    if (best && best.target === "/index.html") {
+      page = "";
+    } else if (best) {
+      page = best.label;
+    } else {
+      page = document.title.split(" \u2013 ")[0].trim();
+    }
+
+    document.title = page && page !== training
+      ? page + " \u2013 " + training
+      : training;
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", apply);
+  } else {
+    apply();
+  }
+})();
+</script>
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Module 2</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+</header>
+
+<section id="roles-responsibilities-and-documentation-when-working-with-personal-data" class="level1">
+<h1>Roles, Responsibilities, and Documentation When Working with Personal Data</h1>
+<section id="introduction" class="level2">
+<h2 data-anchor-id="introduction">Introduction</h2>
+<p>Working with personal data requires careful planning before data are collected, analysed, stored, or shared. This is especially important when the project involves special categories of personal data, often called <strong>sensitive personal data</strong>, such as genetic data or health information in clinical records.</p>
+<p>Good research data management includes organising files, choosing secure storage, and clarifying who is responsible for the data. Researchers also need to protect participants, comply with the General Data Protection Regulation (GDPR) and applicable ethical review requirements, and follow good research practice in their field.</p>
+<p>This module introduces the key roles, responsibilities, and documentation needed when working with personal data in a research project. The focus is on what should be considered before the project starts.</p>
+</section>
+<section id="core-question" class="level2">
+<h2 data-anchor-id="core-question">Core question</h2>
+<p>By the end of this module, you should be able to answer this question.</p>
+<p><strong>What roles, responsibilities, documentation, and safeguards must be in place before I can responsibly work with personal data?</strong></p>
+</section>
+<section id="learning-objectives" class="level2">
+<h2 data-anchor-id="learning-objectives">Learning objectives</h2>
+<p>After completing this module, you should be able to:</p>
+<ol type="1">
+<li><strong>Explain</strong> why identifying roles, responsibilities, documentation, and safeguards is essential when working with personal data.</li>
+<li><strong>Identify and explain</strong> common roles in a research project, such as data controller, data processor, joint data controller, and Data Protection Officer.</li>
+<li><strong>Identify</strong> which key documents are required before processing personal data.</li>
+<li><strong>Apply</strong> a basic checklist to a research scenario involving sensitive personal data.</li>
+<li><strong>Discuss</strong> possible risks, such as re-identification, data breaches, and unclear responsibilities.</li>
+</ol>
+</section>
+<section id="why-personal-data-need-special-care" class="level2">
+<h2 data-anchor-id="why-personal-data-need-special-care">Why personal data need special care</h2>
+<p>Research involving personal data requires additional consideration because the data relate to real people and may affect their privacy, rights, and well-being. This includes the right to respect for private life, protected by Article 8 of the European Convention on Human Rights.</p>
+<p>As described in Module 1, human data may include personal data, including sensitive personal data such as health or genetic data. Module 1 also introduced key concepts such as personal data, data processing, pseudonymisation, GDPR, and ethical review requirements. For a more detailed explanation of these concepts and their application when working with personal data, please refer to Module 1.</p>
+<p>When working with personal data, responsibilities extend beyond data analysis. Data must be managed appropriately throughout the entire data lifecycle, from collection and storage to sharing, archiving, or deletion.</p>
+<p>Because personal data may be linked to individuals, improper handling can pose privacy risks, lead to legal noncompliance, and erode trust in research.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Before a project begins, clarify who is responsible for the personal data and identify the documentation, agreements, and safeguards the project needs.</p>
+</div>
+</div>
+</section>
+<section id="roles-and-responsibilities" class="level2">
+<h2 data-anchor-id="roles-and-responsibilities">Roles and responsibilities</h2>
+<p>Before working with personal data, identify who is responsible for the research and who is responsible for the processing of personal data. Clear roles and responsibilities help ensure legal compliance, protect research participants, and support good research data management practices.</p>
+<section id="data-subject" class="level3">
+<h3 data-anchor-id="data-subject">Data subject</h3>
+<p>A <strong>data subject</strong> is an individual whose personal data are processed, for example when the research team collects, uses, or analyses their data. Depending on the study, this may include patients, research participants, volunteers, or individuals whose information appears in existing datasets.</p>
+<p>Under the GDPR, data subjects have rights relating to the processing of their personal data. These include the right to receive information about the processing, access their data, and request erasure in certain circumstances.</p>
+</section>
+<section id="data-protection-roles-under-the-gdpr" class="level3">
+<h3 data-anchor-id="data-protection-roles-under-the-gdpr">Data protection roles under the GDPR</h3>
+<section id="data-controller" class="level4">
+<h4 data-anchor-id="data-controller">Data controller</h4>
+<p>The data controller decides why and how personal data is processed. In academia, the university or research institution often acts as the data controller. The Controller is responsible for ensuring that the processing complies with applicable regulations, including the GDPR.</p>
+</section>
+<section id="data-processor" class="level4">
+<h4 data-anchor-id="data-processor">Data processor</h4>
+<p>A data processor is an organisation that processes personal data on behalf of and in accordance with documented instructions from the data controller. Examples may include external analysis platforms, IT service providers, or storage services. If a data controller uses a data processor, a Data Processing Agreement (DPA) must be established between them (see <a href="#agreements-between-organisations">Agreements between organisations</a>).</p>
+</section>
+<section id="sub-processor" class="level4">
+<h4 data-anchor-id="sub-processor">Sub-processor</h4>
+<p>A sub-processor carries out specific processing activities on behalf of a processor. The processor needs prior specific or general written authorisation from the controller and must impose the applicable data protection obligations on the sub-processor by contract.</p>
+</section>
+<section id="joint-controllers" class="level4">
+<h4 data-anchor-id="joint-controllers">Joint controllers</h4>
+<p>Sometimes two or more organisations jointly decide why and how personal data is processed. They act as joint controllers for the processing they jointly determine. joint controllers must, in a transparent manner, clearly define and document their respective responsibilities in an arrangement, often set out in a Joint Controllership Agreement (JCA).</p>
+</section>
+<section id="data-protection-officer" class="level4">
+<h4 data-anchor-id="data-protection-officer">Data Protection Officer</h4>
+<p>The Data Protection Officer (DPO) independently monitors the organisation’s compliance with data protection legislation and provides advice on its data protection obligations. The organisation remains responsible for compliance.</p>
+</section>
+</section>
+<section id="ethical-review-roles-under-the-swedish-ethical-review-act" class="level3">
+<h3 data-anchor-id="ethical-review-roles-under-the-swedish-ethical-review-act">Ethical review roles under the Swedish Ethical Review Act</h3>
+<section id="research-principal-forskningshuvudman" class="level4">
+<h4 data-anchor-id="research-principal-forskningshuvudman">Research principal (Forskningshuvudman)</h4>
+<p>The research principal (forskningshuvudman) is the organisation within whose activities the research is conducted, such as a University, region, authority, or company. The research principal is responsible for ensuring that the research is conducted in accordance with the ethical approval and applicable requirements.</p>
+</section>
+<section id="authorised-representative-behörig-företrädare" class="level4">
+<h4 data-anchor-id="authorised-representative-behörig-företrädare">Authorised representative (Behörig företrädare)</h4>
+<p>The authorised representative is a person authorised to represent the research principal, such as a head of department or unit manager. The ethical review application must be signed by both the authorised representative and the responsible researcher.</p>
+</section>
+<section id="responsible-researcher-ansvarig-forskare" class="level4">
+<h4 data-anchor-id="responsible-researcher-ansvarig-forskare">Responsible researcher (Ansvarig forskare)</h4>
+<p>One responsible researcher oversees the research for the whole project and acts as the point of contact for the Swedish Ethical Review Authority and research participants. The person must have sufficient scientific competence and ensure that others involved in the project are appropriately qualified.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Identify the ethical review roles and GDPR roles for each project. An organisation may be both the research principal and the data controller. The data controller must meet GDPR requirements whenever the regulation applies, including for projects that require ethical approval.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="research-data-office" class="level3">
+<h3 data-anchor-id="research-data-office">Research Data Office</h3>
+<p>Many universities and research organisations have a <strong>Research Data Office (RDO)</strong> or a similar support function. Contact your local team early for help with data management planning, approved storage, data sharing, and institutional procedures.</p>
+<!-- Insert Figure 1 here. Caption: Roles and responsibilities in a research project. -->
+</section>
+<section id="in-practice" class="level3">
+<h3 data-anchor-id="in-practice">In practice</h3>
+<p>Before starting a research project involving personal data, you should be clear about your own role and your organisation’s responsibilities.</p>
+<p>Ask yourself:</p>
+<ul>
+<li>Does my project involve personal data? Is the personal data categorised as sensitive (e.g.&nbsp;health or genetic data)?</li>
+<li>Who are the data subjects?</li>
+<li>Who is the research principal?</li>
+<li>Who is authorised to represent the research principal?</li>
+<li>Who is the responsible researcher and main contact for the project?</li>
+<li>Who is the data controller for the processing in this project?</li>
+<li>Are joint data controllers involved?</li>
+<li>Are data processors, sub-processors (e.g.&nbsp;external services) involved?</li>
+<li>Have I contacted the appropriate support functions in my organisation?</li>
+<li>What ethical review, data-protection, and institutional documentation are required before the project begins? Clarifying these roles early helps prevent misunderstandings, ensures legal compliance, and supports responsible data handling throughout the project.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The principal investigator (PI) conducts research within the framework set by the institution. Institutional policies, legal requirements, and applicable agreements govern who can control and use the research data. The institution generally acts as the data controller. It remains accountable for the processing when it engages a processor or authorises a sub-processor.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="where-can-you-get-help" class="level2">
+<h2 data-anchor-id="where-can-you-get-help">Where can you get help?</h2>
+<p>When planning a research project involving personal data, you do not need to solve every question on your own. Most institutions provide specialised support functions that can help with legal, ethical, technical, and data management issues.</p>
+<table class="table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>If you have questions about…</th>
+<th>Who can help?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Data management planning, storage, sharing, archiving, or FAIR data practices</td>
+<td>Research Data Office (RDO) or Data Steward</td>
+</tr>
+<tr class="even">
+<td>GDPR, personal data processing, or data protection requirements</td>
+<td>Legal Affairs Division</td>
+</tr>
+<tr class="odd">
+<td>Ethical review applications and research ethics requirements</td>
+<td>Institutional research ethics support or the Swedish Ethical Review Authority</td>
+</tr>
+<tr class="even">
+<td>Information classification, secure storage, and information security</td>
+<td>Information Security Officer or IT Security Team</td>
+</tr>
+<tr class="odd">
+<td>Data processing agreements, collaboration agreements, or data sharing agreements</td>
+<td>Legal Affairs Division</td>
+</tr>
+<tr class="even">
+<td>Institutional procedures and local policies</td>
+<td>Research Data Office (RDO)</td>
+</tr>
+<tr class="odd">
+<td>Technical solutions for storing or analysing sensitive data</td>
+<td>IT Services or Secure Computing Support Team</td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Contact support early
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Contact the relevant support functions early in the planning phase. Many legal, ethical, and technical requirements must be addressed before data collection begins.</p>
+</div>
+</div>
+</section>
+<section id="required-documentation-assessments-and-agreements" class="level2">
+<h2 data-anchor-id="required-documentation-assessments-and-agreements">Required documentation, assessments, and agreements</h2>
+<p>The documentation and agreements needed depend on the research activities, the data involved, and the roles of participating organisations. The following overview explains the main documents and when they apply. Some requirements may be addressed within a broader document or agreement rather than through separate documents.</p>
+<p>Consult your institution’s support functions early to identify what your project needs. These activities often take place alongside one another during project planning.</p>
+<section id="planning-and-documenting-the-research" class="level3">
+<h3 data-anchor-id="planning-and-documenting-the-research">Planning and documenting the research</h3>
+<section id="data-management-plan" class="level4">
+<h4 data-anchor-id="data-management-plan">Data Management Plan</h4>
+<p>A Data Management Plan (DMP) describes how research data will be collected, organised, stored, protected, shared, and preserved throughout the project. Creating a DMP early can help identify responsibilities, documentation requirements, security needs, and potential risks before data collection begins. The DMP should be reviewed and updated as the project develops.</p>
+</section>
+<section id="ethical-approval" class="level4">
+<h4 data-anchor-id="ethical-approval">Ethical approval</h4>
+<p>Ethical approval is a formal decision from an ethical review authority confirming that a research project may be conducted as described in the approved application. In Sweden, research covered by the Ethical Review Act must receive approval from the Swedish Ethical Review Authority (Etikprövningsmyndigheten) before the research begins.</p>
+<p>If ethical approval is required, this must be obtained before the project starts. See Module 1 for when ethical review and approval are required.</p>
+</section>
+<section id="participant-information-and-consent" class="level4">
+<h4 data-anchor-id="participant-information-and-consent">Participant information and consent</h4>
+<p>Participant information explains the research purpose, what participation involves, how personal data will be used and protected, and whom participants can contact with questions. Participants must also receive applicable information about the processing of their personal data and their data protection rights.</p>
+<p>Where informed consent to participate is required, it must be obtained and documented appropriately. Consent to participate in research should be distinguished from consent as a legal basis for processing personal data under GDPR. The applicable GDPR legal basis must be identified separately.</p>
+</section>
+<section id="record-of-processing-activities-ropa" class="level4">
+<h4 data-anchor-id="record-of-processing-activities-ropa">Record of Processing Activities (ROPA)</h4>
+<p>A Record of Processing Activities, often called ROPA, documents how personal data is processed. It includes information on the purpose, data categories, recipients, retention period, and security measures.</p>
+<p>Ensure that the project’s processing activities are recorded in the organisation’s register in accordance with its internal procedures. This may involve creating a new entry or updating an existing one. Contact your institution’s data protection support function for guidance.</p>
+</section>
+</section>
+<section id="assessing-risks-and-selecting-safeguards" class="level3">
+<h3 data-anchor-id="assessing-risks-and-selecting-safeguards">Assessing risks and selecting safeguards</h3>
+<section id="information-classification" class="level4">
+<h4 data-anchor-id="information-classification">Information classification</h4>
+<p>Information classification helps you determine how sensitive the data are, what level of protection they require, and which systems are suitable. Higher-risk data usually require stronger security measures, such as access control, encryption, secure storage, and clear procedures.</p>
+</section>
+<section id="risk-assessment" class="level4">
+<h4 data-anchor-id="risk-assessment">Risk assessment</h4>
+<p>A risk assessment identifies what could go wrong when handling data, the likelihood and consequences of those events, and the measures needed to reduce the risks. It supports decisions about systems, working procedures, access, and data sharing.</p>
+<p>Information classification and risk assessment should be reviewed when the project or its data handling changes.</p>
+</section>
+<section id="data-protection-impact-assessment-dpia" class="level4">
+<h4 data-anchor-id="data-protection-impact-assessment-dpia">Data Protection Impact Assessment (DPIA)</h4>
+<p>A DPIA is a specific assessment required under GDPR when planned processing is likely to result in a high risk to individuals’ rights and freedoms. Factors such as large-scale processing of sensitive personal data, combining datasets, or using new technologies can make a DPIA necessary.</p>
+<p>The assessment describes the processing, considers its necessity and proportionality, evaluates risks to individuals, and identifies safeguards. A required DPIA must be completed before the relevant processing begins. A general risk assessment does not replace it. Consult your institution’s data protection support function to assess whether a DPIA is needed.</p>
+</section>
+</section>
+<section id="agreements-between-organisations" class="level3">
+<h3 data-anchor-id="agreements-between-organisations">Agreements between organisations</h3>
+<section id="collaboration-agreement" class="level4">
+<h4 data-anchor-id="collaboration-agreement">Collaboration agreement</h4>
+<p>Collaboration agreements establish how organisations will work together in a research project. They define the partners’ responsibilities and address matters such as funding, ownership of research results, publication rights, data access, and data management.</p>
+<p>These arrangements should be discussed early in the project. Data protection and data sharing provisions may be included in the collaboration agreement or documented separately.</p>
+</section>
+<section id="joint-controllership-agreement-jca" class="level4">
+<h4 data-anchor-id="joint-controllership-agreement-jca">Joint Controllership Agreement (JCA)</h4>
+<p>When two or more organisations jointly determine the purposes and means of processing personal data, they are joint controllers. Under Article 26 GDPR, they must establish an arrangement setting out their respective data protection responsibilities, including informing participants and responding to requests to exercise their rights. This arrangement can form part of the collaboration agreement or be documented separately.</p>
+</section>
+<section id="data-processing-agreement" class="level4">
+<h4 data-anchor-id="data-processing-agreement">Data Processing Agreement</h4>
+<p>A DPA is required when a data processor processes personal data on behalf of a data controller. For example, this applies when an external analysis service processes personal data on behalf of the research organisation. The agreement sets out the processing instructions, responsibilities, and safeguards, including confidentiality, security, assistance to the controller, and arrangements for returning or deleting data.</p>
+<p>If the processor engages a sub-processor, appropriate authorisation and contractual arrangements must also be in place.</p>
+</section>
+<section id="data-sharing-or-transfer-agreement" class="level4">
+<h4 data-anchor-id="data-sharing-or-transfer-agreement">Data sharing or transfer agreement</h4>
+<p>A data sharing or transfer agreement can document the conditions for sharing data between organisations acting as separate data controllers. It may specify which data are shared, permitted uses, responsibilities, access restrictions, security measures, and retention or deletion arrangements.</p>
+<p>Institutions may use names such as Data Sharing Agreement or Data Transfer Agreement. These terms are not defined in GDPR, and a separate agreement with either title is not automatically required for every disclosure between controllers. Data sharing conditions may instead be included in a collaboration agreement. Each controller must nevertheless ensure that its sharing and use of the data are lawful.</p>
+</section>
+<section id="international-transfers-of-personal-data" class="level4">
+<h4 data-anchor-id="international-transfers-of-personal-data">International transfers of personal data</h4>
+<p>International collaboration may require additional assessments and safeguards when personal data are transferred or made accessible to recipients outside the EU/EEA. This can include remote access from another country.</p>
+<p>Consult your institution’s legal or data protection support functions before such transfers take place. They can help identify the applicable requirements, assess the proposed arrangements, and establish any necessary safeguards and agreements.</p>
+</section>
+</section>
+<section id="in-practice-1" class="level3">
+<h3 data-anchor-id="in-practice-1">In practice</h3>
+<p>These documents and agreements are often interconnected and should be considered early in the project planning phase.</p>
+<p>For example:</p>
+<ul>
+<li>Check that the planned activities fall within the scope of the ethical approval</li>
+<li>Agreements need to be in place before data can be processed or shared</li>
+<li>Risk assessments can help determine appropriate security measures</li>
+</ul>
+<p>Researchers usually do not prepare all the documentation on their own. Institutional support functions, such as the Research Data Office, Legal Affairs Division and Information Security Officers, can often provide guidance, templates, and support.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Key takeaway
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Proper documentation is essential to ensuring that research involving personal data is ethical, lawful, and well governed.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="a-checklist-for-planning-your-project" class="level2">
+<h2 data-anchor-id="a-checklist-for-planning-your-project">A checklist for planning your project</h2>
+<p>Review the following questions before collecting or processing personal data.</p>
+<section id="purpose-and-legal-basis" class="level3">
+<h3 data-anchor-id="purpose-and-legal-basis">1. Purpose and legal basis</h3>
+<p>Why are personal data needed, and what is the legal basis for processing them under the GDPR? Consent to participate in research does not automatically provide a legal basis for processing personal data. Additional legal requirements apply when processing sensitive personal data, such as health or genetic data.</p>
+</section>
+<section id="data-management-plan-1" class="level3">
+<h3 data-anchor-id="data-management-plan-1">2. Data Management Plan</h3>
+<p>Have you created a Data Management Plan covering how you will collect, organise, store, protect, share, preserve, or delete the data? Have you identified the relevant responsibilities, documentation, and support needs in the DMP?</p>
+</section>
+<section id="roles-and-responsibilities-1" class="level3">
+<h3 data-anchor-id="roles-and-responsibilities-1">3. Roles and responsibilities</h3>
+<p>Who is the data controller? Are data processors, sub-processors, or joint data controllers involved? Clarifying responsibilities early helps ensure accountability throughout the project.</p>
+</section>
+<section id="ethical-approval-and-participant-consent" class="level3">
+<h3 data-anchor-id="ethical-approval-and-participant-consent">4. Ethical approval and participant consent</h3>
+<p>Does the project involve personal data or sensitive personal data, such as health or genetic data? Has the project received the necessary ethical approval? What information has been provided to participants, and what have they consented to? Is the data anonymised or pseudonymised?</p>
+</section>
+<section id="agreements" class="level3">
+<h3 data-anchor-id="agreements">5. Agreements</h3>
+<p>Which arrangements apply to your project? Consider collaboration, joint controllership, data processing, sub-processing, and data sharing. Have you put the necessary agreements in place?</p>
+</section>
+<section id="risk-assessment-and-dpia" class="level3">
+<h3 data-anchor-id="risk-assessment-and-dpia">6. Risk assessment and DPIA</h3>
+<p>Does the planned data processing pose a high risk to the rights and freedoms of the research participants? If so, a Data Protection Impact Assessment (DPIA) is required to identify risks and define measures to reduce them.</p>
+</section>
+<section id="documentation-ropa" class="level3">
+<h3 data-anchor-id="documentation-ropa">7. Documentation (ROPA)</h3>
+<p>Has the processing been properly documented? Depending on your organisation’s responsibilities, this may include maintaining or contributing information to a Record of Processing Activities (ROPA), which documents how and why personal data are processed.</p>
+</section>
+<section id="secure-storage" class="level3">
+<h3 data-anchor-id="secure-storage">8. Secure storage</h3>
+<p>Where will the data be stored? Who will have access? How will confidentiality, integrity, and appropriate security measures be maintained throughout the data lifecycle?</p>
+</section>
+<section id="sharing-and-archiving" class="level3">
+<h3 data-anchor-id="sharing-and-archiving">9. Sharing and archiving</h3>
+<p>Can the data be shared with collaborators or deposited in a repository? Under what conditions? What will happen to the data once the project has ended, and how long should it be retained?</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Clarify open questions
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Resolve any open questions with the relevant support function before you proceed.</p>
+</div>
+</div>
+</section>
+<section id="in-practice-2" class="level3">
+<h3 data-anchor-id="in-practice-2">In practice</h3>
+<p>This checklist should be reviewed during the planning stage—not after data collection has begun. Many of these activities, such as obtaining ethical approval, carrying out a DPIA, or establishing the necessary agreements, can take considerable time and can’t be rectified in retrospect.</p>
+<p>You will rarely need to address all these issues on your own. Your institution’s support functions—such as the Research Data Office, Legal Affairs Division, or information security specialists—can help you determine which requirements apply to your project and ensure that the necessary documentation and safeguards are in place before you begin. <!-- Insert Figure 2 here. Caption: Workflow for handling personal data responsibly. --></p>
+</section>
+</section>
+<section id="plan-early" class="level2">
+<h2 data-anchor-id="plan-early">Plan early</h2>
+<p>Many problems can be avoided if roles, documentation, and risks are discussed early.</p>
+<p>A useful reminder is:</p>
+<p><strong>Plan first.</strong> This protects research participants, the research team, and the institution.</p>
+<p>Put the required approvals, agreements, participant information, and secure storage arrangements in place before collecting data.</p>
+</section>
+<section id="reflection-and-knowledge-check" class="level2">
+<h2 data-anchor-id="reflection-and-knowledge-check">Reflection and knowledge check</h2>
+<p>Before continuing to the exercise, consider the following questions. Try to formulate your own answer before reading the points provided.</p>
+<section id="why-should-the-research-principal-and-data-controller-be-identified-early" class="level3">
+<h3 data-anchor-id="why-should-the-research-principal-and-data-controller-be-identified-early">1. Why should the research principal and data controller be identified early?</h3>
+<p>These roles involve different responsibilities:</p>
+<ul>
+<li>the research principal has overall organisational responsibility for the research</li>
+<li>the data controller determines why and how personal data are processed</li>
+<li>the same organisation may hold both roles, but this should not be assumed</li>
+<li>several research principals or controllers may be involved</li>
+</ul>
+<p>If these roles are unclear, important ethical review and data-protection responsibilities may be overlooked.</p>
+</section>
+<section id="how-can-creating-a-data-management-plan-help-at-the-beginning-of-a-project" class="level3">
+<h3 data-anchor-id="how-can-creating-a-data-management-plan-help-at-the-beginning-of-a-project">2. How can creating a Data Management Plan help at the beginning of a project?</h3>
+<p>A Data Management Plan (DMP) can help the research team identify:</p>
+<ul>
+<li>what data will be collected or created</li>
+<li>where and how the data will be stored</li>
+<li>who should have access to the data</li>
+<li>what security measures are needed</li>
+<li>which documentation and agreements are required</li>
+<li>how the data will be analysed, shared, preserved, or deleted</li>
+</ul>
+<p>The DMP should be reviewed and updated while the project proceeds.</p>
+</section>
+<section id="why-is-a-data-processing-agreement-important" class="level3">
+<h3 data-anchor-id="why-is-a-data-processing-agreement-important">3. Why is a Data Processing Agreement important?</h3>
+<p>Where a Data Processing Agreement is required, failing to establish an appropriate agreement:</p>
+<ul>
+<li>breaches the requirements of Article 28 GDPR</li>
+<li>can leave practical arrangements for security, incident reporting, and assistance to the controller unclear</li>
+<li>increases the risk of misunderstandings about permitted processing and the controller’s instructions</li>
+<li>makes it harder to demonstrate that appropriate contractual safeguards are in place.</li>
+</ul>
+<p>Unclear instructions and inadequate safeguards can contribute to personal data breaches. GDPR infringements may lead to corrective measures or administrative fines. Individuals who suffer material or non-material damage as a result of an infringement may also be entitled to compensation.</p>
+</section>
+<section id="why-might-genetic-data-require-additional-protection" class="level3">
+<h3 data-anchor-id="why-might-genetic-data-require-additional-protection">4. Why might genetic data require additional protection?</h3>
+<p>Genetic data:</p>
+<ul>
+<li>are classified as a special category of personal data under the GDPR</li>
+<li>may be highly identifying and difficult to anonymise</li>
+<li>reveal information about health and biological characteristics of the data subject</li>
+<li>may also reveal information about biological relatives</li>
+<li>could potentially be misused or lead to discrimination</li>
+</ul>
+<p>These characteristics increase the possible consequences of unauthorised access, disclosure, or re-identification.</p>
+<p>Sharing genetic data in Sweden also requires consideration of secrecy rules. When held by a public authority, such as a public university, genetic data may be protected under the Public Access to Information and Secrecy Act (Offentlighets- och sekretesslagen, OSL). Applicable secrecy provisions can restrict disclosure, making sharing legally complex. Before sharing, the institution must assess whether disclosure is permitted under OSL and whether the sharing complies with the GDPR. Consult your institution’s legal support function early.</p>
+</section>
+<section id="who-is-responsible-if-a-data-processor-or-sub-processor-makes-a-mistake" class="level3">
+<h3 data-anchor-id="who-is-responsible-if-a-data-processor-or-sub-processor-makes-a-mistake">5. Who is responsible if a data processor or sub-processor makes a mistake?</h3>
+<p>Responsibility depends on what happened and which obligations were breached.</p>
+<p>The data controller must:</p>
+<ul>
+<li>select data processors that provide sufficient safeguards</li>
+<li>give clear and documented instructions</li>
+<li>ensure that appropriate agreements are in place</li>
+<li>monitor whether the processing complies with those instructions</li>
+</ul>
+<p>Data processors and sub-processors also have their own responsibilities under the GDPR and may be accountable if they breach their legal obligations or act outside the data controller’s instructions.</p>
+</section>
+<section id="what-should-be-considered-before-sharing-data-with-another-research-group" class="level3">
+<h3 data-anchor-id="what-should-be-considered-before-sharing-data-with-another-research-group">6. What should be considered before sharing data with another research group?</h3>
+<p>Sharing sensitive personal data with another research group in Sweden may be possible, but an agreement alone does not make the sharing lawful. Before sharing, the organisations to which the researchers belong must confirm:</p>
+<ul>
+<li>that the disclosure is permitted under the Public Access to Information and Secrecy Act (OSL), where applicable</li>
+<li>that the sharing is covered by the ethical approval and the research purpose</li>
+<li>that there is an appropriate legal basis</li>
+<li>that any agreement required for the proposed sharing is in place</li>
+<li>that confidentiality and secrecy requirements have been assessed</li>
+<li>that only the necessary data are shared</li>
+<li>that appropriate security measures are used</li>
+</ul>
+<p>Sharing data with researchers in another country can be more complicated, particularly when the recipient is outside the EU/EEA. The project may need to consider GDPR international-transfer requirements, Swedish law, the recipient country’s laws, ethical approval, and additional safeguards.</p>
+<p>Researchers should consult their organisation’s Legal Affairs Division and information-security specialists before sharing personal data internationally. The data controller remains responsible for protecting personal data when it is shared or made available for further research.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Exercise
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<section id="a-genomic-research-project" class="level3">
+<h3 data-anchor-id="a-genomic-research-project">A genomic research project</h3>
+<p>A research group at a Swedish university and a regional hospital want to investigate whether particular genetic variants are associated with differences in response to a commonly used medication.</p>
+<p>They plan to:</p>
+<ul>
+<li>jointly plan the research project</li>
+<li>recruit adult research participants through the hospital</li>
+<li>collect biological samples and health information at the hospital</li>
+<li>generate genomic data from the samples</li>
+<li>store the data in a secure computing environment approved for sensitive personal data</li>
+<li>use an external bioinformatics service to perform specific analyses on their behalf</li>
+<li>allow the bioinformatics service to use a separate secure-storage provider to store and process the data during the analysis</li>
+<li>allow access only to authorised researchers and authorised personnel from the service providers, where necessary</li>
+</ul>
+<p>The university and hospital jointly determine the purpose of the research and the essential arrangements for processing the personal data.</p>
+<p>The external bioinformatics service will only analyse the data according to documented instructions. It will not use the data for its own purposes.</p>
+</section>
+<section id="task" class="level3">
+<h3 data-anchor-id="task">Task</h3>
+<p>Discuss the following questions:</p>
+<ol type="1">
+<li><strong>Who has which role?</strong>
+<ul>
+<li>Which organisations are the research principals?</li>
+<li>Who is the responsible researcher?</li>
+<li>Which organisations are the data controllers?</li>
+<li>Who is the data processor?</li>
+<li>Is there a sub-processor?</li>
+<li>Who are the research participants and data subjects?</li>
+</ul></li>
+<li><strong>What should be prepared before the project begins?</strong>
+<ul>
+<li>What roles and responsibilities must be clarified?</li>
+<li>What documentation and agreements are needed?</li>
+</ul></li>
+<li><strong>What are the main risks?</strong>
+<ul>
+<li>Why do genomic data require special care?</li>
+<li>What measures could reduce the risks?</li>
+</ul></li>
+<li><strong>Who can provide support and advice?</strong></li>
+</ol>
+<p><strong>Assumption:</strong> The university and hospital jointly determine why and how the personal data will be processed. The project has no international partners or transfers outside the EU/EEA.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Suggested answers
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<section id="who-has-which-role" class="level4">
+<h4 data-anchor-id="who-has-which-role">1. Who has which role?</h4>
+<p><strong>Research principals</strong></p>
+<p>The university and the hospital are research principals because parts of the research are conducted within both organisations. Each research principal is responsible for the part of the project conducted within their own organisation.</p>
+<p>The university and hospital should agree on which organisation will submit the ethical review application on behalf of the project. The other organisation should be identified as a participating research principal.</p>
+<p><strong>Responsible researcher</strong></p>
+<p>The researcher with overarching scientific responsibility for the project is the responsible researcher. This person leads the research and is the primary point of contact for the Swedish Ethical Review Authority and research participants (data subjects). The scenario does not name this person. The organisations should identify one suitably qualified researcher for the whole project. This could be the university principal investigator (PI), a hospital clinician, or a researcher affiliated with both organisations.</p>
+<p><strong>Authorised representative</strong></p>
+<p>An authorised representative represents the research principal in the ethical review process and signs the application on behalf of the organisation.</p>
+<p>This may, for example, be a head of department, clinic manager, or another authorised manager.</p>
+<p><strong>Joint data controllers</strong></p>
+<p>The university and hospital are joint data controllers because they jointly decide:</p>
+<ul>
+<li>The purpose of the processing of personal data</li>
+<li>why the personal data are needed</li>
+<li>what personal data will be collected</li>
+<li>how the genomic and health data will be used</li>
+<li>the essential arrangements for storing and analysing the data</li>
+</ul>
+<p>The university and hospital must clearly divide and document their respective data-protection responsibilities.</p>
+<p>For example, they should clarify:</p>
+<ul>
+<li>which party provides information to the participants</li>
+<li>which party handles requests from data subjects</li>
+<li>which party controls access to the data</li>
+<li>which party reports and manages a personal data breach</li>
+</ul>
+<p><strong>Data processor</strong></p>
+<p>The external bioinformatics service is a data processor because it analyses personal data on behalf of the university and hospital.</p>
+<p>The data processor:</p>
+<ul>
+<li>follows documented instructions</li>
+<li>does not use the data for its own purposes</li>
+<li>must apply appropriate security measures</li>
+<li>must handle the data according to instructions in a Data Processing Agreement</li>
+</ul>
+<p>The university and hospital remain accountable for the processing even when the analysis is performed by the data processor.</p>
+<p><strong>Sub-processor</strong></p>
+<p>The secure storage provider is a data sub-processor because it is engaged by the bioinformatics service to store and process data as part of the analysis. The sub-processor:</p>
+<ul>
+<li>processes data on behalf of the bioinformatics service</li>
+<li>must follow documented instructions</li>
+<li>does not use the data for its own purposes</li>
+<li>must apply appropriate security measures</li>
+<li>must be covered by a written sub-processing agreement</li>
+</ul>
+<p>The university and hospital must authorise the bioinformatics service to engage the sub-processor. The bioinformatics service (data processor) remains responsible to the joint controllers for ensuring that the sub-processor complies with the required data-protection obligations.</p>
+<p><strong>Research participants and data subjects</strong></p>
+<p>The adults who provide biological samples and health information are research participants. They are also data subjects because the project processes their personal data.</p>
+</section>
+<section id="what-should-be-prepared-before-the-project-begins" class="level4">
+<h4 data-anchor-id="what-should-be-prepared-before-the-project-begins">2. What should be prepared before the project begins?</h4>
+<p>The university and hospital should clarify:</p>
+<ul>
+<li>what the collaboration agreement needs to cover</li>
+<li>their responsibilities as research principals</li>
+<li>who is the authorised representative</li>
+<li>who is the responsible researcher</li>
+<li>their respective responsibilities as joint data controllers</li>
+<li>who will recruit and inform participants</li>
+<li>who will collect the samples and health information</li>
+<li>who may access the genomic and health data</li>
+<li>what analyses the data processor will perform</li>
+<li>whether the bioinformatics service uses any sub-processors</li>
+<li>who is responsible for storage, security, documentation, and data-subject requests</li>
+</ul>
+<p>Basic documentation may include:</p>
+<ul>
+<li>ethical approval (legal requirement)</li>
+<li>clear participant information and documentation of consent to participate (legal requirement)</li>
+<li>a documented GDPR legal basis and an applicable condition for processing special categories of personal data</li>
+<li>a Data Management Plan</li>
+<li>an Article 26 joint controllership arrangement between the university and hospital</li>
+<li>a Data Processing Agreement with the bioinformatics service (legal requirement)</li>
+<li>a Sub-Processing Agreement between the bioinformatics service and the storage provider (legal requirement)</li>
+<li>a description of how access to the data will be controlled</li>
+<li>a plan for secure data transfers between the hospital, university, and data processor</li>
+<li>a plan for storage, retention, preservation, and deletion</li>
+</ul>
+<p>The required approvals, documentation, and agreements should be in place before samples and personal data are collected or transferred.</p>
+</section>
+<section id="what-are-the-main-risks" class="level4">
+<h4 data-anchor-id="what-are-the-main-risks">3. What are the main risks?</h4>
+<p>Genomic data require special care because they:</p>
+<ul>
+<li>are a special category of personal data under the GDPR when they qualify as genetic data</li>
+<li>can be highly identifying, even after direct identifiers have been removed</li>
+<li>may reveal information about biological relatives</li>
+</ul>
+<p>Possible risks include:</p>
+<ul>
+<li>unauthorised access</li>
+<li>re-identification of participants</li>
+<li>accidental disclosure or loss of data</li>
+<li>insecure transfer of data between the hospital, university, and processor</li>
+<li>unclear responsibilities between the university and the hospital</li>
+<li>use of the personal data beyond the approved research purpose</li>
+<li>using a sub-processor without the joint controllers’ authorisation</li>
+<li>unauthorised administrative access by the storage provider</li>
+<li>retention of the data for longer than necessary</li>
+</ul>
+<p>These risks can be reduced by:</p>
+<ul>
+<li>collecting only the personal data needed for the research</li>
+<li>doing an information classification</li>
+<li>using approved secure systems</li>
+<li>limiting access to personal data to authorised individuals</li>
+<li>pseudonymising the data where possible as soon as possible</li>
+<li>using secure methods to transfer the personal data</li>
+<li>clearly documenting the responsibilities of the joint controllers</li>
+<li>providing documented instructions to the Processor through a Data Processing Agreement</li>
+<li>approving the sub-processor before processing begins</li>
+<li>documenting the sub-processor’s role and responsibilities</li>
+<li>verifying where the personal data will be stored and processed</li>
+<li>establishing the necessary agreements</li>
+<li>documenting access and important decisions</li>
+<li>following the Data Management Plan and ethical approval</li>
+</ul>
+</section>
+<section id="who-can-provide-support-and-advice" class="level4">
+<h4 data-anchor-id="who-can-provide-support-and-advice">4. Who can provide support and advice?</h4>
+<p>The researchers may contact:</p>
+<ul>
+<li>a Research Data Office or Data Steward for the Data Management Plan and data management questions</li>
+<li>the organisations’ ethical-review support functions for ethical review requirements</li>
+<li>the Legal Offices for the joint-controller agreement and Data Processing Agreement and for GDPR and questions regarding the processing of personal data.</li>
+<li>the Information Security or IT Security Teams for secure storage, access, and data transfers</li>
+<li>the relevant bioinformatics or research infrastructure support function for advice about analysis workflows and computing resources</li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+</section>
+<section id="key-message" class="level3">
+<h3 data-anchor-id="key-message">Key message</h3>
+<p>The university and hospital are each responsible for the research conducted within their organisation.</p>
+<p>They are also joint controllers of the personal data because they jointly determine why and how the genomic and health data will be processed.</p>
+<p>The external bioinformatics service is a data processor and may analyse data only in accordance with documented instructions. The secure-storage provider is a sub-processor because it is engaged by the bioinformatics service to support the analysis. The sub-processor must be authorised, documented, and subject to appropriate data-protection obligations before it processes the data.</p>
+<p>It is important to remember that responsibilities, safeguards, and agreements must be clarified before the research begins.</p>
+</section>
+</div>
+</div>
+</div>
+
+
+</section>
+</section>
+</section>
+
+</main> <!-- /main -->
+<div class="course-content-next-navigation" hidden="" data-content-next-from="index.html">
+    <a class="course-content-next-link" href="" data-content-navigation-page="module-1/introduction.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        Module 1 →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="module-1/introduction.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="index.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← Introduction
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="module-2/Content-module-2.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        Module 2 →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="module-2/Content-module-2.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="module-1/introduction.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← Module 1
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="module-2/References module-2.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        References →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="module-2/References module-2.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="module-2/Content-module-2.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← Module 2
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="module-3/introduction.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        Module 3 →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="module-3/introduction.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="module-2/References module-2.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← References
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="module-4/Content-module-4.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        Module 4 →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="module-4/Content-module-4.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="module-3/introduction.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← Module 3
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="module-4/References module-4.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        References →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="module-4/References module-4.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="module-4/Content-module-4.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← Module 4
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="module-5/introduction.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        Module 5 →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="module-5/introduction.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="module-4/References module-4.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← References
+    </span>
+</a>
+</div>
+<div class="landing-footer"><div class="landing-footer__meta"><p>By National Bioinformatics Infrastructure Sweden. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><p>This website was built using the <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template">SciLifeLab Training Webpage Template</a> and is hosted on GitHub Pages.</p></div><div class="landing-footer__actions"><a href="https://github.com/NBISweden/working-with-human-data-course" class="landing-footer__image-link"><img src="" data-course-asset="img/github-neg.png" alt="GitHub repository" class="landing-footer__image"></a></div></div>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    text: function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+  function tippyHover(el, contentFn) {
+    const config = {
+      allowHTML: true,
+      content: contentFn,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start'
+    };
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      return note.innerHTML;
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+</body></html>
