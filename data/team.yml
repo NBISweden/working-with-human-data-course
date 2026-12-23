@@ -97,7 +97,7 @@ team:
         - Training lead
        job_title: "Data Steward"
        affiliation: "NBIS"
-       email: "elisavet.torstensson@nblis.se"
+       email: "elisavet.torstensson@nbis.se"
       # Set course_contact to true if participants should be able to identify this person as a course contact.
        course_contact: true
        bio: >
