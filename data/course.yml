@@ -159,12 +159,12 @@ course:
   #
   # Organisations responsible for organising the training
   organizers:
-    - "National Bioinformatics Infrastructure Sweden"
+    - "National Bioinformatics Infrastructure Sweden (NBIS)"
     - ""
 
   # Organisations providing educational content, if applicable. 
   content_providers:
-    - "National Bioinformatics Infrastructure Sweden"
+    - "Data Management Team at NBIS"
     - ""
 
   # Organisations funding the training, if applicable. 
