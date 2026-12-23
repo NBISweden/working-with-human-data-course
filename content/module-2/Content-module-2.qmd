@@ -573,8 +573,6 @@ The researchers may contact:
 - the Information Security or IT Security Teams for secure storage, access, and data transfers
 - the relevant bioinformatics or research infrastructure support function for advice about analysis workflows and computing resources
 
-:::
-
 ### Key message
 
 The university and hospital are each responsible for the research conducted within their organisation.
@@ -584,6 +582,8 @@ They are also joint controllers of the personal data because they jointly determ
 The external bioinformatics service is a data processor and may analyse data only in accordance with documented instructions. The secure-storage provider is a sub-processor because it is engaged by the bioinformatics service to support the analysis. The sub-processor must be authorised, documented, and subject to appropriate data-protection obligations before it processes the data.
 
 It is important to remember that responsibilities, safeguards, and agreements must be clarified before the research begins.
+
+:::
 
 ::::
 
