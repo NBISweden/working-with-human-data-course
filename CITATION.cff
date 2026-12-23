@@ -2,7 +2,7 @@
 # Validate with: cffconvert --validate
 cff-version: 1.2.0
 message: If you use or reuse these training materials, please cite them as below.
-title: Working with Human data
+title: Working with Human Data
 abstract: This is a five-module course on how to manage human research data responsibly, from planning a study to sharing its results. Through practical examples and a case study, you’ll learn to recognise when data need extra protection, understand your legal and ethical responsibilities, and make informed decisions about how to store, transfer, and share sensitive data securely.
 authors:
 - family-names: Torstensson
