@@ -12,9 +12,7 @@ This is a five-module course on how to manage human research data responsibly, f
 This repository contains the website and teaching materials for this
 training instance. The [`main` branch](../../tree/main) holds the
 [landing page](https://github.com/NBISweden/working-with-human-data-course),
-which lists all instances of the training. Each `release-YYMM` branch holds one
-instance (one time the training is given) and is published as its own
-website.
+which lists all instances of the training. Each `release-YYMM` represents one course instance and is published as a separate website. A new instance is created for each course delivery or when the course materials are substantially updated.
 <!-- End of write this yourself. -->
 
 <!-- generated:course-information -->
