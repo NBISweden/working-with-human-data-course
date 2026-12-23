@@ -1,7 +1,7 @@
 ::: {.section-title .instances-band__title}
-All training instances
+Course materials
 :::
 
 ::: {.instance-grid .instance-grid--band}
-- [February 2027](<./2702/>){.instance-pill .instance-pill--current}
+- [View course materials](<./2702/>){.instance-pill .instance-pill--current}
 :::

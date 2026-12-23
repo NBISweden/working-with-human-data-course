@@ -1,5 +1,5 @@
 <!-- generated:header -->
-# Working with human data
+# Working with Human Data
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -76,7 +76,7 @@ materials of a training instance.
 
 If you use these materials, please cite them as:
 
-> Torstensson, E.; Strömberg, M.; Kronander, E.; Jareborg, N. Working with human data. https://nbisweden.github.io/working-with-human-data-course/
+> Torstensson, E.; Strömberg, M.; Kronander, E.; Jareborg, N. Working with Human Data. https://nbisweden.github.io/working-with-human-data-course/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->

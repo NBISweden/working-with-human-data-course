@@ -1,1 +1,1 @@
-- [Go to the latest version of the course](<./2702/>){.hero-cta .hero-cta--primary}
+- [View course materials](<./2702/>){.hero-cta .hero-cta--primary}

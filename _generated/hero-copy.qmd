@@ -1,5 +1,5 @@
 :::{.hero__title}
-Working with human data
+Working with Human Data
 :::
 
 :::{.hero__subtitle}
