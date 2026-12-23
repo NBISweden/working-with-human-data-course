@@ -1,0 +1,37 @@
+<div class="course-resources-page">
+<header class="course-resources-header">
+<div class="course-page-label">Resources</div>
+<h1 class="course-page-title">Explore further after the training</h1>
+<p class="course-page-intro">In this page you can find references of the material used to create the different modules.
+</p>
+</header>
+<section class="course-resources-section">
+<div class="course-resources-section-header">
+<div class="course-resources-section-icon"><i class="bi bi-link-45deg"></i></div>
+<div class="course-resources-section-heading">
+<h2>Useful links</h2>
+<p>Relevant websites, portals, communities, organisations, or other online resources.</p>
+</div>
+</div>
+<div class="course-resources-list">
+<div class="course-resource">
+<div class="course-resource-content">
+<h3>Reference 1</h3>
+</div>
+<a class="course-resource-link course-text-link" href="https://example.org" target="_blank" rel="noopener">View resource <i class="bi bi-box-arrow-up-right"></i></a>
+</div>
+<div class="course-resource">
+<div class="course-resource-content">
+<h3>Reference 2</h3>
+</div>
+<a class="course-resource-link course-text-link" href="https://example.org" target="_blank" rel="noopener">View resource <i class="bi bi-box-arrow-up-right"></i></a>
+</div>
+<div class="course-resource">
+<div class="course-resource-content">
+<h3>Reference 3</h3>
+</div>
+<a class="course-resource-link course-text-link" href="https://example.org" target="_blank" rel="noopener">View resource <i class="bi bi-box-arrow-up-right"></i></a>
+</div>
+</div>
+</section>
+</div>
