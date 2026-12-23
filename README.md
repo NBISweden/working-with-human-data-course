@@ -10,8 +10,7 @@ How do you handle human research data (personal data and sensitive personal data
 
 <!-- Write this yourself -->
 This repository contains the website and teaching materials for the training "Working with Human data". The `main` branch holds the landing page, which lists all
-instances of the training. Each `release-YYMM` branch holds one instance
-(one time the training is given) and is published as its own website.
+instances of the training. Each `release-YYMM` represents one course instance and is published as a separate website. A new instance is created for each course delivery or when the course materials are substantially updated.
 
 <!-- End of write this yourself. -->
 
@@ -54,10 +53,10 @@ of each instance are on its own `release-YYMM` branch.
 |------|------|--------|-------|-------------|
 | Elisavet Torstensson | Founder | Yes |  | NBIS Data Management Team |
 | Mattias Strömberg | Founder | Yes |  | NBIS Data Management Team |
-| Elin Kronander | Contributor | Yes |  | NBIS Data Management Team |
-| Niclas Jareborg | Contributor | Yes |  | NBIS Data Management Team |
+| Elin Kronander | Contributor | No |  | NBIS Data Management Team |
+| Niclas Jareborg | Contributor | No |  | NBIS Data Management Team |
 
-Only authors are credited in the [citation](#citation), and as creators on Zenodo.
+Only authors are credited in the [citation](#citation), and as creators on Zenodo. The others are listed on Zenodo as contributors.
 <!-- /generated:contributors -->
 
 ## Contributing
@@ -76,7 +75,7 @@ materials of a training instance.
 
 If you use these materials, please cite them as:
 
-> Torstensson, E.; Strömberg, M.; Kronander, E.; Jareborg, N. Working with Human Data. https://nbisweden.github.io/working-with-human-data-course/
+> Torstensson, E.; Strömberg, M. Working with Human Data. https://nbisweden.github.io/working-with-human-data-course/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->

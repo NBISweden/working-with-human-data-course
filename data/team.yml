@@ -82,7 +82,7 @@ team:
         - Contributor
       affiliation: "NBIS Data Management Team"
       orcid: ""
-      citation_author: true
+      citation_author: false
 
     - given_names: "Niclas"
       family_names: "Jareborg"
@@ -90,4 +90,4 @@ team:
         - Contributor
       affiliation: "NBIS Data Management Team"
       orcid: ""
-      citation_author: true
+      citation_author: false

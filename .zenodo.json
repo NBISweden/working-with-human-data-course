@@ -10,14 +10,18 @@
     {
       "name": "Strömberg, Mattias",
       "affiliation": "NBIS Data Management Team"
-    },
+    }
+  ],
+  "contributors": [
     {
       "name": "Kronander, Elin",
-      "affiliation": "NBIS Data Management Team"
+      "affiliation": "NBIS Data Management Team",
+      "type": "ProjectMember"
     },
     {
       "name": "Jareborg, Niclas",
-      "affiliation": "NBIS Data Management Team"
+      "affiliation": "NBIS Data Management Team",
+      "type": "ProjectMember"
     }
   ],
   "keywords": [
